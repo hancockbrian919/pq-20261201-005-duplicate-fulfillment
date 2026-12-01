@@ -1,0 +1,22 @@
+{
+  "auth": "897d9dd97a81a1cf7162499c13da9da958ac69fd6aeda09297c946ae35bf67f4",
+  "manifest": {
+    "edition": 1,
+    "items": [
+      {
+        "comment": "合成夜间饮品：出杯速度正常",
+        "customer": "guest-beta-3",
+        "delivery": "cred-beta-03",
+        "id": "rv-beta-3",
+        "observed": 1796139670,
+        "service": "tea-set",
+        "shop": "tea",
+        "stars": 2
+      }
+    ],
+    "occasion": 1796139670,
+    "previous": "fb24275f8736191df01939ed304308e127b34ac4b9d687bec212f026dae791b7",
+    "sequence": 2,
+    "stream": "beta-reviews"
+  }
+}

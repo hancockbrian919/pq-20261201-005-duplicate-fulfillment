@@ -1,0 +1,27 @@
+{
+  "id": "case-alpha-cluster",
+  "decisions": [
+    {
+      "review": "rv-alpha-1",
+      "evidence": "f252c1aba470bb7076bc26dfdd1aae4c8e0b97520b97fd4c1b2460f87f724012",
+      "action": "retain",
+      "basis": "legitimate",
+      "note": "独立核验 cred-alpha-01 对应另一次真实履约，不涉及 F-7781 对账"
+    },
+    {
+      "review": "rv-alpha-3",
+      "evidence": "476119006c5246030ea721f180fba23d875302aeece8b106609eee2261db3d49",
+      "action": "retain",
+      "basis": "legitimate",
+      "note": "独立核验 cred-alpha-03 对应另一次真实履约，不涉及 F-7781 对账"
+    },
+    {
+      "review": "rv-dup-alpha",
+      "evidence": "6c3e0b865ff31d5086125f1176ebdf03b2b8e07d4f2a5f328ab11791f0a3b84d",
+      "action": "exclude",
+      "basis": "verified-ineligible",
+      "source": "b4b39c6988fcfd93713c7fb6d74ac142757cbffd37400f535d03b8e6c8d121cb",
+      "note": "依据 ev-merge-alpha 与 REC-MERGE-01 排除同一履约的重复计分资格"
+    }
+  ]
+}

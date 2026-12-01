@@ -1,0 +1,30 @@
+{
+  "stream": "alpha-orders",
+  "edition": 1,
+  "sequence": 1,
+  "previous": null,
+  "occasion": 1796138170,
+  "items": [
+    {
+      "id": "cred-alpha-01",
+      "shop": "tea",
+      "customer": "guest-alpha-1",
+      "service": "tea-set",
+      "completed": 1796136670
+    },
+    {
+      "id": "cred-alpha-7781",
+      "shop": "tea",
+      "customer": "guest-7781",
+      "service": "tea-set",
+      "completed": 1796136370
+    },
+    {
+      "id": "cred-alpha-03",
+      "shop": "tea",
+      "customer": "guest-alpha-3",
+      "service": "tea-set",
+      "completed": 1796137870
+    }
+  ]
+}

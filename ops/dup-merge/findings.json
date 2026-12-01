@@ -1,0 +1,973 @@
+{
+  "scenario": "two-authenticated-sources-same-fulfillment-merge-correction",
+  "run_utc": "2026-12-01T16:16:10Z",
+  "root": "/workspace/ops/dup-merge/desk",
+  "timeline": {
+    "run_epoch": 1796141770,
+    "run_utc": "2026-12-01T16:16:10Z",
+    "cred-alpha-01.completed": 1796136670,
+    "rv-alpha-1.observed": 1796136970,
+    "cred-alpha-7781.completed": 1796136370,
+    "rv-dup-alpha.observed": 1796137270,
+    "cred-alpha-03.completed": 1796137870,
+    "rv-alpha-3.observed": 1796138170,
+    "cred-beta-01.completed": 1796133370,
+    "rv-beta-1.observed": 1796134570,
+    "cred-beta-4409.completed": 1796137870,
+    "rv-dup-beta.observed": 1796138470,
+    "cred-beta-03.completed": 1796139370,
+    "rv-beta-3.observed": 1796139670,
+    "alpha_minus_beta_confirmation_seconds": 1500
+  },
+  "sources": {
+    "alpha-orders": {
+      "commitment": "9d3124852393194478d3c2ee49ebffa47da458a550ba60a1c634bf979321e6e6",
+      "verification": {
+        "valid": true,
+        "last_sequence": 1,
+        "errors": []
+      }
+    },
+    "alpha-reviews": {
+      "commitment": "aa2afc8adb33024f92dcd53b5257eccd9b2485a1ff9eeaa92ea27f2806438e03",
+      "verification": {
+        "valid": true,
+        "last_sequence": 2,
+        "errors": []
+      }
+    },
+    "beta-orders": {
+      "commitment": "f8221df2883066eb33387d0a7cdf7a0017ba0af14611226cb25618cef9b77337",
+      "verification": {
+        "valid": true,
+        "last_sequence": 1,
+        "errors": []
+      }
+    },
+    "beta-reviews": {
+      "commitment": "93296e8f24a4062fb8afb6a5e6380d46c9ad8276a4a9a6051790a2b930e0e74b",
+      "verification": {
+        "valid": true,
+        "last_sequence": 2,
+        "errors": []
+      }
+    }
+  },
+  "reviews": {
+    "rv-alpha-1": {
+      "fingerprint": "f1a7cb5e3d7eaabbbe317e72ab00af1da6aae2e265657d7161730c8c7bb07001",
+      "initial_weight": 4
+    },
+    "rv-alpha-3": {
+      "fingerprint": "f550d14052cdafe68ac847e91c5d3c3c36097def8c68f8a3c0bd5e4eda12fc8d",
+      "initial_weight": 4
+    },
+    "rv-beta-1": {
+      "fingerprint": "b4678ea248b04154a7407907e59ac5d6450880abb651c54ce295e570dcc70e66",
+      "initial_weight": 4
+    },
+    "rv-beta-3": {
+      "fingerprint": "72930ba3fd034c87e33402e89205f3a7a359845ce441a28ae38db7cf77989f74",
+      "initial_weight": 4
+    },
+    "rv-dup-alpha": {
+      "fingerprint": "30db773c42054f4b6cd26bbe7c29acd334aa095d752d7ade2b5dffb5b8ccee8d",
+      "initial_weight": 4
+    },
+    "rv-dup-beta": {
+      "fingerprint": "e2ce9608fb52ffb224193125bbeb1fde434b1e243af6a54a52ff5df52f3d171c",
+      "initial_weight": 4
+    }
+  },
+  "publications": {
+    "pub-01-baseline": {
+      "digest": "ece995c4a60c2d0b7ed959d4a56e71900d099b83be14e266bd04616696d96c38",
+      "cursor": 6,
+      "score": {
+        "counted_reviews": 6,
+        "cursor": 6,
+        "published": null,
+        "rating": "3.67",
+        "revisions": 6,
+        "shop": "tea",
+        "unpublished_changes": true,
+        "weight": 24,
+        "weighted": 88
+      }
+    },
+    "pub-02-merge-alpha": {
+      "digest": "52fbe15d7a1e970cb66b38f1872f245c8cafa043b3e4d206f04bd6d535746bd6",
+      "cursor": 7,
+      "score": {
+        "counted_reviews": 5,
+        "cursor": 7,
+        "published": "ece995c4a60c2d0b7ed959d4a56e71900d099b83be14e266bd04616696d96c38",
+        "rating": "3.60",
+        "revisions": 7,
+        "shop": "tea",
+        "unpublished_changes": true,
+        "weight": 20,
+        "weighted": 72
+      }
+    },
+    "pub-03-merge-both": {
+      "digest": "d5e76fd348c4e0d2b2b725acefbb42308c5a92da965fac8d5d57cdf9df405604",
+      "cursor": 8,
+      "score": {
+        "counted_reviews": 4,
+        "cursor": 8,
+        "published": "52fbe15d7a1e970cb66b38f1872f245c8cafa043b3e4d206f04bd6d535746bd6",
+        "rating": "3.25",
+        "revisions": 8,
+        "shop": "tea",
+        "unpublished_changes": true,
+        "weight": 16,
+        "weighted": 52
+      }
+    },
+    "pub-04-corrected-restored": {
+      "digest": "419c7485c42d1b4f59f8e796523a4cbcfe0f21fdf5e1191539394011fbc113cb",
+      "cursor": 10,
+      "score": {
+        "counted_reviews": 6,
+        "cursor": 10,
+        "published": "d5e76fd348c4e0d2b2b725acefbb42308c5a92da965fac8d5d57cdf9df405604",
+        "rating": "3.67",
+        "revisions": 10,
+        "shop": "tea",
+        "unpublished_changes": true,
+        "weight": 24,
+        "weighted": 88
+      }
+    }
+  },
+  "rulings": {
+    "case-alpha-cluster": {
+      "ruling_digest": "51e2357a08d27617309896e62114bb55652df2df2b19552a238bb38ab8b37a16",
+      "decided_by": "judge-alpha",
+      "exclude": [
+        "rv-dup-alpha"
+      ],
+      "retain": [
+        "rv-alpha-1",
+        "rv-alpha-3"
+      ],
+      "merge_evidence": "b4b39c6988fcfd93713c7fb6d74ac142757cbffd37400f535d03b8e6c8d121cb",
+      "appeal": {
+        "id": "ap-alpha-01",
+        "opened_by": "seller-tea",
+        "decided_by": "appeal-judge",
+        "decision": "reinstate"
+      }
+    },
+    "case-beta-dup": {
+      "ruling_digest": "fae5665afaafffcac0db40dcebff97e8944a64bea45158c3fbcb0df3cb75ff5e",
+      "decided_by": "judge-beta",
+      "exclude": [
+        "rv-dup-beta"
+      ],
+      "retain": [],
+      "merge_evidence": "c72f02f0388e2a8cc50766f0d70a3d2c19a2046e5b56e16e33b04a9b81bbdb91",
+      "appeal": {
+        "id": "ap-beta-01",
+        "opened_by": "seller-tea",
+        "decided_by": "appeal-judge",
+        "decision": "reinstate"
+      }
+    }
+  },
+  "delivery_corrections": {
+    "cred-beta-4409": [
+      "corr-merge-beta",
+      "corr-restore-beta"
+    ],
+    "cred-alpha-7781": []
+  },
+  "event_attribution_samples": [
+    {
+      "via_step": 57,
+      "after_weight": 0,
+      "before_weight": 4,
+      "reason": "case-excluded",
+      "review": "rv-dup-alpha",
+      "seq": 7,
+      "stars": 4
+    },
+    {
+      "via_step": 75,
+      "after_weight": 0,
+      "before_weight": 4,
+      "reason": "case-excluded",
+      "review": "rv-dup-beta",
+      "seq": 8,
+      "stars": 5
+    },
+    {
+      "via_step": 98,
+      "after_weight": 4,
+      "before_weight": 0,
+      "reason": "purchase-verified",
+      "review": "rv-dup-beta",
+      "seq": 9,
+      "stars": 5
+    },
+    {
+      "via_step": 98,
+      "after_weight": 4,
+      "before_weight": 0,
+      "reason": "purchase-verified",
+      "review": "rv-dup-alpha",
+      "seq": 10,
+      "stars": 4
+    },
+    {
+      "via_step": 99,
+      "after_weight": 0,
+      "before_weight": 4,
+      "reason": "case-excluded",
+      "review": "rv-dup-alpha",
+      "seq": 7,
+      "stars": 4
+    },
+    {
+      "via_step": 99,
+      "after_weight": 0,
+      "before_weight": 4,
+      "reason": "case-excluded",
+      "review": "rv-dup-beta",
+      "seq": 8,
+      "stars": 5
+    },
+    {
+      "via_step": 99,
+      "after_weight": 4,
+      "before_weight": 0,
+      "reason": "purchase-verified",
+      "review": "rv-dup-beta",
+      "seq": 9,
+      "stars": 5
+    },
+    {
+      "via_step": 99,
+      "after_weight": 4,
+      "before_weight": 0,
+      "reason": "purchase-verified",
+      "review": "rv-dup-alpha",
+      "seq": 10,
+      "stars": 4
+    }
+  ],
+  "final_appeals": {
+    "items": [
+      {
+        "case_id": "case-alpha-cluster",
+        "decided": 1796141772,
+        "decision": "reinstate",
+        "id": "ap-alpha-01",
+        "opened": 1796141772,
+        "review": "rv-dup-alpha",
+        "state": "decided"
+      },
+      {
+        "case_id": "case-beta-dup",
+        "decided": 1796141772,
+        "decision": "reinstate",
+        "id": "ap-beta-01",
+        "opened": 1796141771,
+        "review": "rv-dup-beta",
+        "state": "decided"
+      }
+    ],
+    "next": null,
+    "shop": "tea"
+  },
+  "final_queue": [
+    {
+      "review": "rv-alpha-1",
+      "state": "closed",
+      "weight": 4,
+      "signals": [
+        "similar-evidence"
+      ]
+    },
+    {
+      "review": "rv-alpha-3",
+      "state": "closed",
+      "weight": 4,
+      "signals": [
+        "similar-evidence"
+      ]
+    },
+    {
+      "review": "rv-beta-1",
+      "state": "clear",
+      "weight": 4,
+      "signals": []
+    },
+    {
+      "review": "rv-beta-3",
+      "state": "clear",
+      "weight": 4,
+      "signals": []
+    },
+    {
+      "review": "rv-dup-alpha",
+      "state": "closed",
+      "weight": 4,
+      "signals": [
+        "similar-evidence"
+      ]
+    },
+    {
+      "review": "rv-dup-beta",
+      "state": "closed",
+      "weight": 4,
+      "signals": [
+        "similar-evidence"
+      ]
+    }
+  ],
+  "audit": {
+    "verify_shop": {
+      "foreign_key_errors": 0,
+      "issues": [],
+      "journal": {
+        "digest": "ea6827209e1d2f613bb9d29ecd968bc38f3d7d99f4daa94387cf02b53386231a",
+        "seq": 57
+      },
+      "release_count": 4,
+      "review_count": 6,
+      "shop": "tea",
+      "storage": "ok",
+      "valid": true
+    },
+    "segment_end": {
+      "digest": "ea6827209e1d2f613bb9d29ecd968bc38f3d7d99f4daa94387cf02b53386231a",
+      "seq": 57
+    },
+    "inspect_valid": true,
+    "explain_alpha_valid": true,
+    "explain_beta_valid": true
+  },
+  "assertions": [
+    {
+      "check": "source-import-alpha-orders-seq1",
+      "ok": true,
+      "detail": {
+        "stream": "alpha-orders",
+        "seq": 1,
+        "digest": "464851a99d2d4f138e1bfd7db726afa325dda18c7075b42d40cc1e219312734f"
+      }
+    },
+    {
+      "check": "source-import-beta-orders-seq1",
+      "ok": true,
+      "detail": {
+        "stream": "beta-orders",
+        "seq": 1,
+        "digest": "a20d2316a465ce803663101c6431152a23325e015150b8fbdad8e18715a7f3dc"
+      }
+    },
+    {
+      "check": "source-import-alpha-reviews-seq1",
+      "ok": true,
+      "detail": {
+        "stream": "alpha-reviews",
+        "seq": 1,
+        "digest": "1ebe87e58b92f93d492fbc577e1444b44bb32271f3766f2af74ef679edcf6e74"
+      }
+    },
+    {
+      "check": "source-import-alpha-reviews-seq2",
+      "ok": true,
+      "detail": {
+        "stream": "alpha-reviews",
+        "seq": 2,
+        "digest": "68ff6093cbb9fc9917c7815a17825d64e847e95b0cfe28f060090d1c1c3f00b9"
+      }
+    },
+    {
+      "check": "source-import-beta-reviews-seq1",
+      "ok": true,
+      "detail": {
+        "stream": "beta-reviews",
+        "seq": 1,
+        "digest": "fb24275f8736191df01939ed304308e127b34ac4b9d687bec212f026dae791b7"
+      }
+    },
+    {
+      "check": "source-import-beta-reviews-seq2",
+      "ok": true,
+      "detail": {
+        "stream": "beta-reviews",
+        "seq": 2,
+        "digest": "c714870f04bc3769b7d64f5c16042c16f186b578960ff06c0b90e1682af7a1ed"
+      }
+    },
+    {
+      "check": "six-reviews-authenticated",
+      "ok": true,
+      "detail": {
+        "weights": {
+          "rv-alpha-1": 4,
+          "rv-dup-alpha": 4,
+          "rv-alpha-3": 4,
+          "rv-beta-1": 4,
+          "rv-dup-beta": 4,
+          "rv-beta-3": 4
+        }
+      }
+    },
+    {
+      "check": "verify-source-alpha-orders",
+      "ok": true,
+      "detail": {
+        "last_sequence": 1,
+        "errors": []
+      }
+    },
+    {
+      "check": "verify-source-alpha-reviews",
+      "ok": true,
+      "detail": {
+        "last_sequence": 2,
+        "errors": []
+      }
+    },
+    {
+      "check": "verify-source-beta-orders",
+      "ok": true,
+      "detail": {
+        "last_sequence": 1,
+        "errors": []
+      }
+    },
+    {
+      "check": "verify-source-beta-reviews",
+      "ok": true,
+      "detail": {
+        "last_sequence": 2,
+        "errors": []
+      }
+    },
+    {
+      "check": "inspect-baseline-valid",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "check": "baseline-score",
+      "ok": true,
+      "detail": {
+        "counted_reviews": 6,
+        "cursor": 6,
+        "published": null,
+        "rating": "3.67",
+        "revisions": 6,
+        "shop": "tea",
+        "unpublished_changes": true,
+        "weight": 24,
+        "weighted": 88
+      }
+    },
+    {
+      "check": "verify-pub01",
+      "ok": true,
+      "detail": {
+        "cursor": 6,
+        "digest": "ece995c4a60c2d0b7ed959d4a56e71900d099b83be14e266bd04616696d96c38",
+        "score": {
+          "counted_reviews": 6,
+          "rating": "3.67",
+          "revisions": 6,
+          "weight": 24,
+          "weighted": 88
+        },
+        "shop": "tea"
+      }
+    },
+    {
+      "check": "similarity-only-leads",
+      "ok": true,
+      "detail": {
+        "rv-alpha-1": [
+          "similar-evidence"
+        ],
+        "rv-alpha-3": [
+          "similar-evidence"
+        ],
+        "rv-dup-alpha": [
+          "similar-evidence"
+        ],
+        "rv-dup-beta": [
+          "similar-evidence"
+        ]
+      }
+    },
+    {
+      "check": "cases-captured",
+      "ok": true,
+      "detail": {
+        "case_a": [
+          {
+            "assessment": 7,
+            "digest": "f252c1aba470bb7076bc26dfdd1aae4c8e0b97520b97fd4c1b2460f87f724012",
+            "review": "rv-alpha-1"
+          },
+          {
+            "assessment": 8,
+            "digest": "476119006c5246030ea721f180fba23d875302aeece8b106609eee2261db3d49",
+            "review": "rv-alpha-3"
+          },
+          {
+            "assessment": 9,
+            "digest": "6c3e0b865ff31d5086125f1176ebdf03b2b8e07d4f2a5f328ab11791f0a3b84d",
+            "review": "rv-dup-alpha"
+          }
+        ],
+        "case_b": [
+          {
+            "assessment": 5,
+            "digest": "463e127d3232e5d8dd7c064422f77ed7899af7315b3a48966ffdf15e831f475c",
+            "review": "rv-dup-beta"
+          }
+        ]
+      }
+    },
+    {
+      "check": "reject:43-rule-beta-no-proof",
+      "ok": true,
+      "detail": {
+        "expected": "evidence",
+        "got": {
+          "error": "evidence",
+          "message": "排除需要独立且仍有效的来源不合格证据"
+        }
+      }
+    },
+    {
+      "check": "beta-case-rollback-open",
+      "ok": true,
+      "detail": {
+        "closed": null,
+        "digest": "165fa2e543c075b4dced63a195788d9acb3e556b9343890cffdccae6e8cf7566",
+        "evidence": [
+          {
+            "assessment": 5,
+            "digest": "463e127d3232e5d8dd7c064422f77ed7899af7315b3a48966ffdf15e831f475c",
+            "review": "rv-dup-beta"
+          }
+        ],
+        "id": "case-beta-dup",
+        "opened": 1796141771,
+        "policy": 1,
+        "purpose": "合并对账前线索核查：beta 来源与 alpha 跨源同文近时的一条评价",
+        "reviews": [
+          {
+            "disposition": null,
+            "review": "rv-dup-beta"
+          }
+        ],
+        "shop": "tea",
+        "status": "open"
+      }
+    },
+    {
+      "check": "score-after-alpha-ruling",
+      "ok": true,
+      "detail": {
+        "counted_reviews": 5,
+        "cursor": 7,
+        "published": "ece995c4a60c2d0b7ed959d4a56e71900d099b83be14e266bd04616696d96c38",
+        "rating": "3.60",
+        "revisions": 7,
+        "shop": "tea",
+        "unpublished_changes": true,
+        "weight": 20,
+        "weighted": 72
+      }
+    },
+    {
+      "check": "rv-dup-alpha-excluded",
+      "ok": true,
+      "detail": {
+        "fingerprint": "30db773c42054f4b6cd26bbe7c29acd334aa095d752d7ade2b5dffb5b8ccee8d",
+        "id": "rv-dup-alpha",
+        "observed": 1796137270,
+        "reason": "case-excluded",
+        "recorded": 1796141770,
+        "service": "tea-set",
+        "shop": "tea",
+        "stars": 4,
+        "weight": 0
+      }
+    },
+    {
+      "check": "delta-p1-p2-is-alpha-ruling",
+      "ok": true,
+      "detail": [
+        {
+          "after_weight": 0,
+          "before_weight": 4,
+          "reason": "case-excluded",
+          "review": "rv-dup-alpha",
+          "seq": 7,
+          "stars": 4
+        }
+      ]
+    },
+    {
+      "check": "beta-appeal-pending",
+      "ok": true,
+      "detail": {
+        "deadline": 1797351371,
+        "id": "ap-beta-01",
+        "replayed": false,
+        "state": "pending"
+      }
+    },
+    {
+      "check": "score-after-beta-ruling",
+      "ok": true,
+      "detail": {
+        "counted_reviews": 4,
+        "cursor": 8,
+        "published": "52fbe15d7a1e970cb66b38f1872f245c8cafa043b3e4d206f04bd6d535746bd6",
+        "rating": "3.25",
+        "revisions": 8,
+        "shop": "tea",
+        "unpublished_changes": true,
+        "weight": 16,
+        "weighted": 52
+      }
+    },
+    {
+      "check": "rv-dup-beta-still-excluded-after-fact-correction",
+      "ok": true,
+      "detail": {
+        "fingerprint": "e2ce9608fb52ffb224193125bbeb1fde434b1e243af6a54a52ff5df52f3d171c",
+        "id": "rv-dup-beta",
+        "observed": 1796138470,
+        "reason": "case-excluded",
+        "recorded": 1796141770,
+        "service": "tea-set",
+        "shop": "tea",
+        "stars": 5,
+        "weight": 0
+      }
+    },
+    {
+      "check": "beta-delivery-correction-chain-merge",
+      "ok": true,
+      "detail": {
+        "corrections": [
+          {
+            "actor": "recon-clerk",
+            "id": "corr-merge-beta",
+            "reason": "登记合并对账 REC-MERGE-01：cred-beta-4409 与 cred-alpha-7781 证明为同一次实际履约 F-7781（各自编号、确认时点相差 1500 秒）；该 beta 凭据不再作为独立已核消费事实。两份认证原始来件保留；本更正不撤销任何独立裁决。",
+            "recorded": 1796141771,
+            "state": "revoked"
+          }
+        ],
+        "delivery": "cred-beta-4409",
+        "next": null,
+        "review": "rv-dup-beta",
+        "shop": "tea",
+        "state": "revoked"
+      }
+    },
+    {
+      "check": "delta-p2-p3-is-beta-ruling",
+      "ok": true,
+      "detail": [
+        {
+          "after_weight": 0,
+          "before_weight": 4,
+          "reason": "case-excluded",
+          "review": "rv-dup-beta",
+          "seq": 8,
+          "stars": 5
+        }
+      ]
+    },
+    {
+      "check": "notice-merge-acked",
+      "ok": true,
+      "detail": [
+        {
+          "at": 1796141772,
+          "recipient": "seller-tea"
+        }
+      ]
+    },
+    {
+      "check": "notice-merge-causes",
+      "ok": true,
+      "detail": {
+        "after": {
+          "counted_reviews": 4,
+          "rating": "3.25",
+          "weight": 16,
+          "weighted": 52
+        },
+        "before": {
+          "counted_reviews": 5,
+          "rating": "3.60",
+          "weight": 20,
+          "weighted": 72
+        },
+        "causes": [
+          {
+            "changes": 1,
+            "difference": -4,
+            "reason": "case-excluded",
+            "score_difference": -20
+          }
+        ],
+        "previous": "pub-02-merge-alpha",
+        "previous_digest": "52fbe15d7a1e970cb66b38f1872f245c8cafa043b3e4d206f04bd6d535746bd6",
+        "publication": "pub-03-merge-both",
+        "publication_digest": "d5e76fd348c4e0d2b2b725acefbb42308c5a92da965fac8d5d57cdf9df405604",
+        "shop": "tea"
+      }
+    },
+    {
+      "check": "correction-fact-does-not-revoke-ruling",
+      "ok": true,
+      "detail": {
+        "counted_reviews": 4,
+        "cursor": 8,
+        "published": "d5e76fd348c4e0d2b2b725acefbb42308c5a92da965fac8d5d57cdf9df405604",
+        "rating": "3.25",
+        "revisions": 8,
+        "shop": "tea",
+        "unpublished_changes": false,
+        "weight": 16,
+        "weighted": 52
+      }
+    },
+    {
+      "check": "reject:102-decide-beta-by-original-judge",
+      "ok": true,
+      "detail": {
+        "expected": "independence",
+        "got": {
+          "error": "independence",
+          "message": "该事项需由独立组织办理"
+        }
+      }
+    },
+    {
+      "check": "reject:103-decide-beta-bad-digest",
+      "ok": true,
+      "detail": {
+        "expected": "integrity",
+        "got": {
+          "error": "integrity",
+          "message": "申诉未引用实际原裁决"
+        }
+      }
+    },
+    {
+      "check": "appeal-beta-reinstated",
+      "ok": true,
+      "detail": {
+        "decision": "reinstate",
+        "id": "ap-beta-01",
+        "replayed": false
+      }
+    },
+    {
+      "check": "rv-dup-beta-restored-weight4",
+      "ok": true,
+      "detail": {
+        "fingerprint": "e2ce9608fb52ffb224193125bbeb1fde434b1e243af6a54a52ff5df52f3d171c",
+        "id": "rv-dup-beta",
+        "observed": 1796138470,
+        "reason": "purchase-verified",
+        "recorded": 1796141770,
+        "service": "tea-set",
+        "shop": "tea",
+        "stars": 5,
+        "weight": 4
+      }
+    },
+    {
+      "check": "alpha-appeal-opened",
+      "ok": true,
+      "detail": {
+        "deadline": 1797351371,
+        "id": "ap-alpha-01",
+        "replayed": false,
+        "state": "pending"
+      }
+    },
+    {
+      "check": "reject:107-decide-alpha-by-original-judge",
+      "ok": true,
+      "detail": {
+        "expected": "independence",
+        "got": {
+          "error": "independence",
+          "message": "该事项需由独立组织办理"
+        }
+      }
+    },
+    {
+      "check": "appeal-alpha-reinstated",
+      "ok": true,
+      "detail": {
+        "decision": "reinstate",
+        "id": "ap-alpha-01",
+        "replayed": false
+      }
+    },
+    {
+      "check": "rv-dup-alpha-restored-weight4",
+      "ok": true,
+      "detail": {
+        "fingerprint": "30db773c42054f4b6cd26bbe7c29acd334aa095d752d7ade2b5dffb5b8ccee8d",
+        "id": "rv-dup-alpha",
+        "observed": 1796137270,
+        "reason": "purchase-verified",
+        "recorded": 1796141770,
+        "service": "tea-set",
+        "shop": "tea",
+        "stars": 4,
+        "weight": 4
+      }
+    },
+    {
+      "check": "final-score-restored-baseline-aggregate",
+      "ok": true,
+      "detail": {
+        "counted_reviews": 6,
+        "cursor": 10,
+        "published": "d5e76fd348c4e0d2b2b725acefbb42308c5a92da965fac8d5d57cdf9df405604",
+        "rating": "3.67",
+        "revisions": 10,
+        "shop": "tea",
+        "unpublished_changes": true,
+        "weight": 24,
+        "weighted": 88
+      }
+    },
+    {
+      "check": "delta-p3-p4-two-reinstatements",
+      "ok": true,
+      "detail": [
+        {
+          "after_weight": 4,
+          "before_weight": 0,
+          "reason": "purchase-verified",
+          "review": "rv-dup-beta",
+          "seq": 9,
+          "stars": 5
+        },
+        {
+          "after_weight": 4,
+          "before_weight": 0,
+          "reason": "purchase-verified",
+          "review": "rv-dup-alpha",
+          "seq": 10,
+          "stars": 4
+        }
+      ]
+    },
+    {
+      "check": "notice-correction-causes",
+      "ok": true,
+      "detail": {
+        "after": {
+          "counted_reviews": 6,
+          "rating": "3.67",
+          "weight": 24,
+          "weighted": 88
+        },
+        "before": {
+          "counted_reviews": 4,
+          "rating": "3.25",
+          "weight": 16,
+          "weighted": 52
+        },
+        "causes": [
+          {
+            "changes": 2,
+            "difference": 8,
+            "reason": "purchase-verified",
+            "score_difference": 36
+          }
+        ],
+        "previous": "pub-03-merge-both",
+        "previous_digest": "d5e76fd348c4e0d2b2b725acefbb42308c5a92da965fac8d5d57cdf9df405604",
+        "publication": "pub-04-corrected-restored",
+        "publication_digest": "419c7485c42d1b4f59f8e796523a4cbcfe0f21fdf5e1191539394011fbc113cb",
+        "shop": "tea"
+      }
+    },
+    {
+      "check": "final-source-alpha-orders",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "check": "final-source-alpha-reviews",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "check": "final-source-beta-orders",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "check": "final-source-beta-reviews",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "check": "verify-shop-valid",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "check": "audit-segment-chain",
+      "ok": true,
+      "detail": {
+        "segment": {
+          "digest": "ea6827209e1d2f613bb9d29ecd968bc38f3d7d99f4daa94387cf02b53386231a",
+          "seq": 57
+        },
+        "shop_journal": {
+          "digest": "ea6827209e1d2f613bb9d29ecd968bc38f3d7d99f4daa94387cf02b53386231a",
+          "seq": 57
+        }
+      }
+    },
+    {
+      "check": "inspect-final-valid",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "check": "explain-both-clean",
+      "ok": true,
+      "detail": {
+        "a": {
+          "appeals": [],
+          "assessments": [],
+          "decisions": [],
+          "effects": [],
+          "purchase": []
+        },
+        "b": {
+          "appeals": [],
+          "assessments": [],
+          "decisions": [],
+          "effects": [],
+          "purchase": []
+        }
+      }
+    }
+  ]
+}

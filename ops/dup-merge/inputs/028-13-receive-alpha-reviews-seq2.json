@@ -1,0 +1,22 @@
+{
+  "auth": "545bab5887259a0c356ca3269b8a61aa3071ebe3524f12c022fc5dd250ec8ff1",
+  "manifest": {
+    "edition": 1,
+    "items": [
+      {
+        "comment": "合成到店履约：同文案模板的核销与出餐体验",
+        "customer": "guest-alpha-3",
+        "delivery": "cred-alpha-03",
+        "id": "rv-alpha-3",
+        "observed": 1796138170,
+        "service": "tea-set",
+        "shop": "tea",
+        "stars": 2
+      }
+    ],
+    "occasion": 1796138170,
+    "previous": "1ebe87e58b92f93d492fbc577e1444b44bb32271f3766f2af74ef679edcf6e74",
+    "sequence": 2,
+    "stream": "alpha-reviews"
+  }
+}

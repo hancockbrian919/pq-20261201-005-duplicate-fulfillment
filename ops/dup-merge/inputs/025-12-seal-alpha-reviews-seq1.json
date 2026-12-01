@@ -1,0 +1,29 @@
+{
+  "stream": "alpha-reviews",
+  "edition": 1,
+  "sequence": 1,
+  "previous": null,
+  "occasion": 1796137270,
+  "items": [
+    {
+      "id": "rv-alpha-1",
+      "shop": "tea",
+      "customer": "guest-alpha-1",
+      "service": "tea-set",
+      "stars": 5,
+      "comment": "合成到店履约：同文案模板的核销与出餐体验",
+      "observed": 1796136970,
+      "delivery": "cred-alpha-01"
+    },
+    {
+      "id": "rv-dup-alpha",
+      "shop": "tea",
+      "customer": "guest-7781",
+      "service": "tea-set",
+      "stars": 4,
+      "comment": "合成到店履约：同文案模板的核销与出餐体验",
+      "observed": 1796137270,
+      "delivery": "cred-alpha-7781"
+    }
+  ]
+}

@@ -1,0 +1,210 @@
+[001] OK  init <- -  00-init
+[002] OK  install-policy <- desk-admin  01-policy-rev1
+[003] OK  add-shop <- desk-admin  02-add-shop-tea
+[004] OK  add-member <- desk-admin  03-member-feed-alpha
+[005] OK  add-member <- desk-admin  03-member-feed-beta
+[006] OK  add-member <- desk-admin  03-member-recon-clerk
+[007] OK  add-member <- desk-admin  03-member-investigator
+[008] OK  add-member <- desk-admin  03-member-judge-alpha
+[009] OK  add-member <- desk-admin  03-member-judge-beta
+[010] OK  add-member <- desk-admin  03-member-appeal-judge
+[011] OK  add-member <- desk-admin  03-member-auditor
+[012] OK  add-member <- desk-admin  03-member-seller-tea
+[013] OK  make-source-key <- -  10-make-key-alpha-orders
+[014] OK  make-source-key <- -  10-make-key-alpha-reviews
+[015] OK  make-source-key <- -  10-make-key-beta-orders
+[016] OK  make-source-key <- -  10-make-key-beta-reviews
+[017] OK  register-stream <- desk-admin  11-register-alpha-orders
+[018] OK  register-stream <- desk-admin  11-register-alpha-reviews
+[019] OK  register-stream <- desk-admin  11-register-beta-orders
+[020] OK  register-stream <- desk-admin  11-register-beta-reviews
+[021] OK  seal-source <- -  12-seal-alpha-orders-seq1
+[022] OK  receive-source <- feed-alpha  13-receive-alpha-orders-seq1
+  [ASSERT OK] source-import-alpha-orders-seq1: {'stream': 'alpha-orders', 'seq': 1, 'digest': '464851a99d2d4f138e1bfd7db726afa325dda18c7075b42d40cc1e219312734f'}
+[023] OK  seal-source <- -  12-seal-beta-orders-seq1
+[024] OK  receive-source <- feed-beta  13-receive-beta-orders-seq1
+  [ASSERT OK] source-import-beta-orders-seq1: {'stream': 'beta-orders', 'seq': 1, 'digest': 'a20d2316a465ce803663101c6431152a23325e015150b8fbdad8e18715a7f3dc'}
+[025] OK  seal-source <- -  12-seal-alpha-reviews-seq1
+[026] OK  receive-source <- feed-alpha  13-receive-alpha-reviews-seq1
+  [ASSERT OK] source-import-alpha-reviews-seq1: {'stream': 'alpha-reviews', 'seq': 1, 'digest': '1ebe87e58b92f93d492fbc577e1444b44bb32271f3766f2af74ef679edcf6e74'}
+[027] OK  seal-source <- -  12-seal-alpha-reviews-seq2
+[028] OK  receive-source <- feed-alpha  13-receive-alpha-reviews-seq2
+  [ASSERT OK] source-import-alpha-reviews-seq2: {'stream': 'alpha-reviews', 'seq': 2, 'digest': '68ff6093cbb9fc9917c7815a17825d64e847e95b0cfe28f060090d1c1c3f00b9'}
+[029] OK  seal-source <- -  12-seal-beta-reviews-seq1
+[030] OK  receive-source <- feed-beta  13-receive-beta-reviews-seq1
+  [ASSERT OK] source-import-beta-reviews-seq1: {'stream': 'beta-reviews', 'seq': 1, 'digest': 'fb24275f8736191df01939ed304308e127b34ac4b9d687bec212f026dae791b7'}
+[031] OK  seal-source <- -  12-seal-beta-reviews-seq2
+[032] OK  receive-source <- feed-beta  13-receive-beta-reviews-seq2
+  [ASSERT OK] source-import-beta-reviews-seq2: {'stream': 'beta-reviews', 'seq': 2, 'digest': 'c714870f04bc3769b7d64f5c16042c16f186b578960ff06c0b90e1682af7a1ed'}
+  [ASSERT OK] six-reviews-authenticated: {'weights': {'rv-alpha-1': 4, 'rv-dup-alpha': 4, 'rv-alpha-3': 4, 'rv-beta-1': 4, 'rv-dup-beta': 4, 'rv-beta-3': 4}}
+[033] OK  verify-source <- auditor  20-verify-source-alpha-orders
+  [ASSERT OK] verify-source-alpha-orders: {'last_sequence': 1, 'errors': []}
+[034] OK  verify-source <- auditor  20-verify-source-alpha-reviews
+  [ASSERT OK] verify-source-alpha-reviews: {'last_sequence': 2, 'errors': []}
+[035] OK  verify-source <- auditor  20-verify-source-beta-orders
+  [ASSERT OK] verify-source-beta-orders: {'last_sequence': 1, 'errors': []}
+[036] OK  verify-source <- auditor  20-verify-source-beta-reviews
+  [ASSERT OK] verify-source-beta-reviews: {'last_sequence': 2, 'errors': []}
+[037] OK  source-trace <- auditor  21-source-trace-dup-alpha
+[038] OK  source-trace <- auditor  22-source-trace-dup-beta
+[039] OK  inspect-evidence <- auditor  23-inspect-evidence-baseline
+  [ASSERT OK] inspect-baseline-valid: []
+[040] OK  score <- auditor  30-score-baseline
+  [ASSERT OK] baseline-score: {'counted_reviews': 6, 'cursor': 6, 'published': None, 'rating': '3.67', 'revisions': 6, 'shop': 'tea', 'unpublished_changes': True, 'weight': 24, 'weighted': 88}
+[041] OK  publish-score <- auditor  31-publish-pub01
+[042] OK  export-score <- auditor  32-export-pub01
+[043] OK  verify-score <- -  33-verify-pub01
+  [ASSERT OK] verify-pub01: {'cursor': 6, 'digest': 'ece995c4a60c2d0b7ed959d4a56e71900d099b83be14e266bd04616696d96c38', 'score': {'counted_reviews': 6, 'rating': '3.67', 'revisions': 6, 'weight': 24, 'weighted': 88}, 'shop': 'tea'}
+[044] OK  review-queue <- investigator  40-review-queue
+  [ASSERT OK] similarity-only-leads: {'rv-alpha-1': ['similar-evidence'], 'rv-alpha-3': ['similar-evidence'], 'rv-dup-alpha': ['similar-evidence'], 'rv-dup-beta': ['similar-evidence']}
+[045] OK  open-case <- investigator  41-open-case-alpha
+[046] OK  open-case <- investigator  42-open-case-beta
+  [ASSERT OK] cases-captured: {'case_a': [{'assessment': 7, 'digest': 'f252c1aba470bb7076bc26dfdd1aae4c8e0b97520b97fd4c1b2460f87f724012', 'review': 'rv-alpha-1'}, {'assessment': 8, 'digest': '476119006c5246030ea721f180fba23d875302aeece8b106609eee2261db3d49', 'review': 'rv-alpha-3'}, {'assessment': 9, 'digest': '6c3e0b865ff31d5086125f1176ebdf03b2b8e07d4f2a5f328ab11791f0a3b84d', 'review': 'rv-dup-alpha'}], 'case_b': [{'assessment': 5, 'digest': '463e127d3232e5d8dd7c064422f77ed7899af7315b3a48966ffdf15e831f475c', 'review': 'rv-dup-beta'}]}
+[047] EXPECTED-REJECT rule-case <- judge-beta code=evidence  43-rule-beta-no-proof
+  [ASSERT OK] reject:43-rule-beta-no-proof: {'expected': 'evidence', 'got': {'error': 'evidence', 'message': '排除需要独立且仍有效的来源不合格证据'}}
+[048] OK  case <- investigator  44-case-beta-still-open
+  [ASSERT OK] beta-case-rollback-open: {'closed': None, 'digest': '165fa2e543c075b4dced63a195788d9acb3e556b9343890cffdccae6e8cf7566', 'evidence': [{'assessment': 5, 'digest': '463e127d3232e5d8dd7c064422f77ed7899af7315b3a48966ffdf15e831f475c', 'review': 'rv-dup-beta'}], 'id': 'case-beta-dup', 'opened': 1796141771, 'policy': 1, 'purpose': '合并对账前线索核查：beta 来源与 alpha 跨源同文近时的一条评价', 'reviews': [{'disposition': None, 'review': 'rv-dup-beta'}], 'shop': 'tea', 'status': 'open'}
+[049] OK  submit-evidence <- recon-clerk  50-evidence-merge-alpha
+[050] OK  rule-case <- judge-alpha  51-rule-case-alpha
+[051] OK  score <- auditor  52-score-after-alpha
+  [ASSERT OK] score-after-alpha-ruling: {'counted_reviews': 5, 'cursor': 7, 'published': 'ece995c4a60c2d0b7ed959d4a56e71900d099b83be14e266bd04616696d96c38', 'rating': '3.60', 'revisions': 7, 'shop': 'tea', 'unpublished_changes': True, 'weight': 20, 'weighted': 72}
+[052] OK  show-review <- auditor  53-show-rv-dup-alpha
+  [ASSERT OK] rv-dup-alpha-excluded: {'fingerprint': '30db773c42054f4b6cd26bbe7c29acd334aa095d752d7ade2b5dffb5b8ccee8d', 'id': 'rv-dup-alpha', 'observed': 1796137270, 'reason': 'case-excluded', 'recorded': 1796141770, 'service': 'tea-set', 'shop': 'tea', 'stars': 4, 'weight': 0}
+[053] OK  score-trace <- auditor  54-score-trace-alpha-dup
+[054] OK  publish-score <- auditor  55-publish-pub02-alpha
+[055] OK  export-score <- auditor  56-export-pub02
+[056] OK  verify-score <- -  57-verify-pub02
+[057] OK  score-changes <- auditor  58-changes-p1-p2
+  [ASSERT OK] delta-p1-p2-is-alpha-ruling: [{'after_weight': 0, 'before_weight': 4, 'reason': 'case-excluded', 'review': 'rv-dup-alpha', 'seq': 7, 'stars': 4}]
+[058] OK  case-effects <- auditor  59-case-effects-alpha
+[059] OK  case-packet <- auditor  60-packet-alpha-early
+[060] OK  verify-packet <- -  61-verify-packet-alpha-early
+[061] OK  submit-evidence <- recon-clerk  70-evidence-merge-beta
+[062] OK  rule-case <- judge-beta  71-rule-case-beta
+[063] OK  submit-appeal <- seller-tea  72-submit-appeal-beta
+  [ASSERT OK] beta-appeal-pending: {'deadline': 1797351371, 'id': 'ap-beta-01', 'replayed': False, 'state': 'pending'}
+[064] OK  correct-delivery <- recon-clerk  73-correct-delivery-merge-beta
+[065] OK  score <- auditor  74-score-after-beta-ruling
+  [ASSERT OK] score-after-beta-ruling: {'counted_reviews': 4, 'cursor': 8, 'published': '52fbe15d7a1e970cb66b38f1872f245c8cafa043b3e4d206f04bd6d535746bd6', 'rating': '3.25', 'revisions': 8, 'shop': 'tea', 'unpublished_changes': True, 'weight': 16, 'weighted': 52}
+[066] OK  show-review <- auditor  75-show-rv-dup-beta
+  [ASSERT OK] rv-dup-beta-still-excluded-after-fact-correction: {'fingerprint': 'e2ce9608fb52ffb224193125bbeb1fde434b1e243af6a54a52ff5df52f3d171c', 'id': 'rv-dup-beta', 'observed': 1796138470, 'reason': 'case-excluded', 'recorded': 1796141770, 'service': 'tea-set', 'shop': 'tea', 'stars': 5, 'weight': 0}
+[067] OK  score-trace <- auditor  76-score-trace-beta-dup
+[068] OK  delivery-history <- auditor  77-delivery-history-beta
+  [ASSERT OK] beta-delivery-correction-chain-merge: {'corrections': [{'actor': 'recon-clerk', 'id': 'corr-merge-beta', 'reason': '登记合并对账 REC-MERGE-01：cred-beta-4409 与 cred-alpha-7781 证明为同一次实际履约 F-7781（各自编号、确认时点相差 1500 秒）；该 beta 凭据不再作为独立已核消费事实。两份认证原始来件保留；本更正不撤销任何独立裁决。', 'recorded': 1796141771, 'state': 'revoked'}], 'delivery': 'cred-beta-4409', 'next': None, 'review': 'rv-dup-beta', 'shop': 'tea', 'state': 'revoked'}
+[069] OK  case <- auditor  78-snapshot-case-alpha
+[070] OK  case <- auditor  79-snapshot-case-beta
+[071] OK  appeals <- auditor  80-snapshot-appeals
+[072] OK  publish-score <- auditor  81-publish-pub03-merge-both
+[073] OK  export-score <- auditor  82-export-pub03
+[074] OK  verify-score <- -  83-verify-pub03
+[075] OK  score-changes <- auditor  84-changes-p2-p3
+  [ASSERT OK] delta-p2-p3-is-beta-ruling: [{'after_weight': 0, 'before_weight': 4, 'reason': 'case-excluded', 'review': 'rv-dup-beta', 'seq': 8, 'stars': 5}]
+[076] OK  case-effects <- auditor  85-case-effects-beta
+[077] OK  case-packet <- auditor  86-packet-beta
+[078] OK  verify-packet <- -  87-verify-packet-beta
+[079] OK  issue-notice <- auditor  88-issue-notice-merge
+[080] OK  notice <- seller-tea  89-seller-read-notice-merge
+[081] OK  ack-notice <- seller-tea  90-seller-ack-notice-merge
+[082] OK  verify-notice <- -  91-verify-notice-merge
+[083] OK  notice <- auditor  92-auditor-notice-merge
+  [ASSERT OK] notice-merge-acked: [{'at': 1796141772, 'recipient': 'seller-tea'}]
+  [ASSERT OK] notice-merge-causes: {'after': {'counted_reviews': 4, 'rating': '3.25', 'weight': 16, 'weighted': 52}, 'before': {'counted_reviews': 5, 'rating': '3.60', 'weight': 20, 'weighted': 72}, 'causes': [{'changes': 1, 'difference': -4, 'reason': 'case-excluded', 'score_difference': -20}], 'previous': 'pub-02-merge-alpha', 'previous_digest': '52fbe15d7a1e970cb66b38f1872f245c8cafa043b3e4d206f04bd6d535746bd6', 'publication': 'pub-03-merge-both', 'publication_digest': 'd5e76fd348c4e0d2b2b725acefbb42308c5a92da965fac8d5d57cdf9df405604', 'shop': 'tea'}
+[084] OK  correct-delivery <- recon-clerk  100-correct-restore-beta
+[085] OK  score <- auditor  101-score-before-appeal-decisions
+  [ASSERT OK] correction-fact-does-not-revoke-ruling: {'counted_reviews': 4, 'cursor': 8, 'published': 'd5e76fd348c4e0d2b2b725acefbb42308c5a92da965fac8d5d57cdf9df405604', 'rating': '3.25', 'revisions': 8, 'shop': 'tea', 'unpublished_changes': False, 'weight': 16, 'weighted': 52}
+[086] EXPECTED-REJECT decide-appeal <- judge-beta code=independence  102-decide-beta-by-original-judge
+  [ASSERT OK] reject:102-decide-beta-by-original-judge: {'expected': 'independence', 'got': {'error': 'independence', 'message': '该事项需由独立组织办理'}}
+[087] EXPECTED-REJECT decide-appeal <- appeal-judge code=integrity  103-decide-beta-bad-digest
+  [ASSERT OK] reject:103-decide-beta-bad-digest: {'expected': 'integrity', 'got': {'error': 'integrity', 'message': '申诉未引用实际原裁决'}}
+[088] OK  decide-appeal <- appeal-judge  104-decide-appeal-beta-reinstate
+  [ASSERT OK] appeal-beta-reinstated: {'decision': 'reinstate', 'id': 'ap-beta-01', 'replayed': False}
+[089] OK  show-review <- auditor  105-show-rv-dup-beta-restored
+  [ASSERT OK] rv-dup-beta-restored-weight4: {'fingerprint': 'e2ce9608fb52ffb224193125bbeb1fde434b1e243af6a54a52ff5df52f3d171c', 'id': 'rv-dup-beta', 'observed': 1796138470, 'reason': 'purchase-verified', 'recorded': 1796141770, 'service': 'tea-set', 'shop': 'tea', 'stars': 5, 'weight': 4}
+[090] OK  submit-appeal <- seller-tea  106-submit-appeal-alpha
+  [ASSERT OK] alpha-appeal-opened: {'deadline': 1797351371, 'id': 'ap-alpha-01', 'replayed': False, 'state': 'pending'}
+[091] EXPECTED-REJECT decide-appeal <- judge-alpha code=independence  107-decide-alpha-by-original-judge
+  [ASSERT OK] reject:107-decide-alpha-by-original-judge: {'expected': 'independence', 'got': {'error': 'independence', 'message': '该事项需由独立组织办理'}}
+[092] OK  decide-appeal <- appeal-judge  108-decide-appeal-alpha-reinstate
+  [ASSERT OK] appeal-alpha-reinstated: {'decision': 'reinstate', 'id': 'ap-alpha-01', 'replayed': False}
+[093] OK  show-review <- auditor  109-show-rv-dup-alpha-restored
+  [ASSERT OK] rv-dup-alpha-restored-weight4: {'fingerprint': '30db773c42054f4b6cd26bbe7c29acd334aa095d752d7ade2b5dffb5b8ccee8d', 'id': 'rv-dup-alpha', 'observed': 1796137270, 'reason': 'purchase-verified', 'recorded': 1796141770, 'service': 'tea-set', 'shop': 'tea', 'stars': 4, 'weight': 4}
+[094] OK  score <- auditor  110-score-final
+  [ASSERT OK] final-score-restored-baseline-aggregate: {'counted_reviews': 6, 'cursor': 10, 'published': 'd5e76fd348c4e0d2b2b725acefbb42308c5a92da965fac8d5d57cdf9df405604', 'rating': '3.67', 'revisions': 10, 'shop': 'tea', 'unpublished_changes': True, 'weight': 24, 'weighted': 88}
+[095] OK  publish-score <- auditor  111-publish-pub04-corrected
+[096] OK  export-score <- auditor  112-export-pub04
+[097] OK  verify-score <- -  113-verify-pub04
+[098] OK  score-changes <- auditor  114-changes-p3-p4
+  [ASSERT OK] delta-p3-p4-two-reinstatements: [{'after_weight': 4, 'before_weight': 0, 'reason': 'purchase-verified', 'review': 'rv-dup-beta', 'seq': 9, 'stars': 5}, {'after_weight': 4, 'before_weight': 0, 'reason': 'purchase-verified', 'review': 'rv-dup-alpha', 'seq': 10, 'stars': 4}]
+[099] OK  score-changes <- auditor  115-changes-p1-p4-all
+[100] OK  issue-notice <- auditor  116-issue-notice-correction
+[101] OK  notice <- seller-tea  117-seller-read-notice-correction
+[102] OK  ack-notice <- seller-tea  118-seller-ack-notice-correction
+[103] OK  verify-notice <- -  119-verify-notice-correction
+  [ASSERT OK] notice-correction-causes: {'after': {'counted_reviews': 6, 'rating': '3.67', 'weight': 24, 'weighted': 88}, 'before': {'counted_reviews': 4, 'rating': '3.25', 'weight': 16, 'weighted': 52}, 'causes': [{'changes': 2, 'difference': 8, 'reason': 'purchase-verified', 'score_difference': 36}], 'previous': 'pub-03-merge-both', 'previous_digest': 'd5e76fd348c4e0d2b2b725acefbb42308c5a92da965fac8d5d57cdf9df405604', 'publication': 'pub-04-corrected-restored', 'publication_digest': '419c7485c42d1b4f59f8e796523a4cbcfe0f21fdf5e1191539394011fbc113cb', 'shop': 'tea'}
+[104] OK  verify-source <- auditor  120-final-verify-source-alpha-orders
+  [ASSERT OK] final-source-alpha-orders: []
+[105] OK  verify-source <- auditor  120-final-verify-source-alpha-reviews
+  [ASSERT OK] final-source-alpha-reviews: []
+[106] OK  verify-source <- auditor  120-final-verify-source-beta-orders
+  [ASSERT OK] final-source-beta-orders: []
+[107] OK  verify-source <- auditor  120-final-verify-source-beta-reviews
+  [ASSERT OK] final-source-beta-reviews: []
+[108] OK  verify-shop <- auditor  121-verify-shop
+  [ASSERT OK] verify-shop-valid: []
+[109] OK  audit-segment <- auditor  122-audit-segment
+[110] OK  verify-segment <- -  123-verify-segment
+  [ASSERT OK] audit-segment-chain: {'segment': {'digest': 'ea6827209e1d2f613bb9d29ecd968bc38f3d7d99f4daa94387cf02b53386231a', 'seq': 57}, 'shop_journal': {'digest': 'ea6827209e1d2f613bb9d29ecd968bc38f3d7d99f4daa94387cf02b53386231a', 'seq': 57}}
+[111] OK  inspect-evidence <- auditor  124-inspect-evidence-final
+  [ASSERT OK] inspect-final-valid: []
+[112] OK  explain-evidence <- auditor  125-explain-rv-dup-alpha
+[113] OK  explain-evidence <- auditor  126-explain-rv-dup-beta
+  [ASSERT OK] explain-both-clean: {'a': {'appeals': [], 'assessments': [], 'decisions': [], 'effects': [], 'purchase': []}, 'b': {'appeals': [], 'assessments': [], 'decisions': [], 'effects': [], 'purchase': []}}
+[114] OK  case-packet <- auditor  127-packet-alpha-final
+[115] OK  verify-packet <- -  128-verify-packet-alpha-final
+[116] OK  case-packet <- auditor  129-packet-beta-final
+[117] OK  verify-packet <- -  130-verify-packet-beta-final
+[118] OK  appeals <- auditor  131-appeals-final
+[119] OK  delivery-history <- auditor  132-delivery-history-alpha
+[120] OK  delivery-history <- auditor  132b-delivery-history-beta-final
+[121] OK  purchase-changes <- auditor  133-purchase-changes
+[122] OK  score-history <- auditor  134-score-history
+[123] OK  score-trace <- auditor  135-score-trace-alpha-final
+[124] OK  score-trace <- auditor  136-score-trace-beta-final
+[125] OK  review-queue <- investigator  137-review-queue-final
+[126] OK  review-basis <- auditor  138-review-basis-alpha
+[127] OK  review-basis <- auditor  139-review-basis-beta
+
+===== EXERCISE COMPLETE =====
+{
+  "P1": {
+    "digest": "ece995c4a60c2d0b",
+    "cursor": 6,
+    "rating": "3.67",
+    "counted": 6,
+    "weight": 24
+  },
+  "P2": {
+    "digest": "52fbe15d7a1e970c",
+    "cursor": 7,
+    "rating": "3.60",
+    "counted": 5,
+    "weight": 20
+  },
+  "P3": {
+    "digest": "d5e76fd348c4e0d2",
+    "cursor": 8,
+    "rating": "3.25",
+    "counted": 4,
+    "weight": 16
+  },
+  "P4": {
+    "digest": "419c7485c42d1b4f",
+    "cursor": 10,
+    "rating": "3.67",
+    "counted": 6,
+    "weight": 24
+  },
+  "assertions_passed": 48,
+  "assertions_total": 48,
+  "audit_valid": true
+}

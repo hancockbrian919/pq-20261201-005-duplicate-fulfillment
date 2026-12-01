@@ -1,0 +1,33 @@
+{
+  "auth": "cb8e932bbace1026b7bd242bb7f590b34f3f368676dae052b6aaf95b6131107b",
+  "manifest": {
+    "edition": 1,
+    "items": [
+      {
+        "completed": 1796136670,
+        "customer": "guest-alpha-1",
+        "id": "cred-alpha-01",
+        "service": "tea-set",
+        "shop": "tea"
+      },
+      {
+        "completed": 1796136370,
+        "customer": "guest-7781",
+        "id": "cred-alpha-7781",
+        "service": "tea-set",
+        "shop": "tea"
+      },
+      {
+        "completed": 1796137870,
+        "customer": "guest-alpha-3",
+        "id": "cred-alpha-03",
+        "service": "tea-set",
+        "shop": "tea"
+      }
+    ],
+    "occasion": 1796138170,
+    "previous": null,
+    "sequence": 1,
+    "stream": "alpha-orders"
+  }
+}

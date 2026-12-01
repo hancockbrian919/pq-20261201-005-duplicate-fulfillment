@@ -1,0 +1,10 @@
+{
+  "revision": 1,
+  "purchase_window": 604800,
+  "proof_weight": 4,
+  "unverified_weight": 1,
+  "cohort_window": 3600,
+  "cohort_minimum": 3,
+  "appeal_window": 1209600,
+  "max_case_reviews": 100
+}

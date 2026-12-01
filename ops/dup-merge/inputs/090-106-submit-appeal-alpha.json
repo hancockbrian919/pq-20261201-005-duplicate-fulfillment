@@ -1,0 +1,6 @@
+{
+  "id": "ap-alpha-01",
+  "case": "case-alpha-cluster",
+  "review": "rv-dup-alpha",
+  "reason": "依据 REC-CORRECT-02 两次分别履约证据，alpha 凭据 cred-alpha-7781 始终 confirmed；请求对 case-alpha-cluster 中 rv-dup-alpha 的排除独立复核。"
+}

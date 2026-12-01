@@ -1,0 +1,19 @@
+{
+  "stream": "alpha-reviews",
+  "edition": 1,
+  "sequence": 2,
+  "previous": "1ebe87e58b92f93d492fbc577e1444b44bb32271f3766f2af74ef679edcf6e74",
+  "occasion": 1796138170,
+  "items": [
+    {
+      "id": "rv-alpha-3",
+      "shop": "tea",
+      "customer": "guest-alpha-3",
+      "service": "tea-set",
+      "stars": 2,
+      "comment": "合成到店履约：同文案模板的核销与出餐体验",
+      "observed": 1796138170,
+      "delivery": "cred-alpha-03"
+    }
+  ]
+}

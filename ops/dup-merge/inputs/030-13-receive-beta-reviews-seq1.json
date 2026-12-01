@@ -1,0 +1,32 @@
+{
+  "auth": "0cdda66c9ba4ec06f909041396f2646bf984b336fd02d57e85a9ea438cfdcb2a",
+  "manifest": {
+    "edition": 1,
+    "items": [
+      {
+        "comment": "合成早茶套餐：分量与菜单描述一致",
+        "customer": "guest-beta-1",
+        "delivery": "cred-beta-01",
+        "id": "rv-beta-1",
+        "observed": 1796134570,
+        "service": "tea-set",
+        "shop": "tea",
+        "stars": 4
+      },
+      {
+        "comment": "合成到店履约：同文案模板的核销与出餐体验",
+        "customer": "guest-7781",
+        "delivery": "cred-beta-4409",
+        "id": "rv-dup-beta",
+        "observed": 1796138470,
+        "service": "tea-set",
+        "shop": "tea",
+        "stars": 5
+      }
+    ],
+    "occasion": 1796138470,
+    "previous": null,
+    "sequence": 1,
+    "stream": "beta-reviews"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "id": "ap-alpha-01",
+  "original": "51e2357a08d27617309896e62114bb55652df2df2b19552a238bb38ab8b37a16",
+  "action": "reinstate",
+  "basis": "REC-CORRECT-02 证明 cred-alpha-7781（ORD-F7781-A）为两次分别履约之一，凭据始终 confirmed 且当前核验通过；恢复 rv-dup-alpha 贡献。case-alpha-cluster 原裁决不改写。"
+}

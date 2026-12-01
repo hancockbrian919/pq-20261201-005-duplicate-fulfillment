@@ -1,0 +1,9 @@
+{
+  "id": "ev-merge-alpha",
+  "case": "case-alpha-cluster",
+  "review": "rv-dup-alpha",
+  "review_digest": "30db773c42054f4b6cd26bbe7c29acd334aa095d752d7ade2b5dffb5b8ccee8d",
+  "kind": "source-disavowed",
+  "observed": 1796141170,
+  "note": "REC-MERGE-01 独立对账：cred-alpha-7781 与 cred-beta-4409 编号及确认时点不同，但核销链路证明同指一次实际履约 F-7781（guest-7781/tea-set）；同文近时仅为线索。请认定 rv-dup-alpha 不具独立计分资格；两份原始记录保留。"
+}

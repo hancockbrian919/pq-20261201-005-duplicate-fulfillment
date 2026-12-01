@@ -1,0 +1,6 @@
+{
+  "id": "corr-merge-beta",
+  "delivery": "cred-beta-4409",
+  "state": "revoked",
+  "reason": "登记合并对账 REC-MERGE-01：cred-beta-4409 与 cred-alpha-7781 证明为同一次实际履约 F-7781（各自编号、确认时点相差 1500 秒）；该 beta 凭据不再作为独立已核消费事实。两份认证原始来件保留；本更正不撤销任何独立裁决。"
+}

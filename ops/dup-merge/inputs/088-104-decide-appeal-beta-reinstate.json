@@ -1,0 +1,6 @@
+{
+  "id": "ap-beta-01",
+  "original": "fae5665afaafffcac0db40dcebff97e8944a64bea45158c3fbcb0df3cb75ff5e",
+  "action": "reinstate",
+  "basis": "REC-CORRECT-02 证明两次分别履约；corr-restore-beta 后 cred-beta-4409 恢复 confirmed，商家/服务/消费者绑定与时限均通过当前核验；依申诉制度恢复 rv-dup-beta 的实际贡献。case-beta-dup 原裁决与摘要保持不变。"
+}

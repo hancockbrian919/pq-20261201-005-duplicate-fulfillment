@@ -1,0 +1,17 @@
+{
+  "run_epoch": 1796141770,
+  "run_utc": "2026-12-01T16:16:10Z",
+  "cred-alpha-01.completed": 1796136670,
+  "rv-alpha-1.observed": 1796136970,
+  "cred-alpha-7781.completed": 1796136370,
+  "rv-dup-alpha.observed": 1796137270,
+  "cred-alpha-03.completed": 1796137870,
+  "rv-alpha-3.observed": 1796138170,
+  "cred-beta-01.completed": 1796133370,
+  "rv-beta-1.observed": 1796134570,
+  "cred-beta-4409.completed": 1796137870,
+  "rv-dup-beta.observed": 1796138470,
+  "cred-beta-03.completed": 1796139370,
+  "rv-beta-3.observed": 1796139670,
+  "alpha_minus_beta_confirmation_seconds": 1500
+}

@@ -1,0 +1,867 @@
+{
+  "after": 0,
+  "entries": [
+    {
+      "digest": "d01b825107a9ddedff6288a1a4b721847e89999aa476d4dbc7e2b7eab8c52851",
+      "prior": "0000000000000000000000000000000000000000000000000000000000000000",
+      "record": {
+        "action": "install-policy",
+        "actor": "desk-admin",
+        "at": 1796141770,
+        "detail": {},
+        "subject": "1"
+      },
+      "seq": 1
+    },
+    {
+      "digest": "a93a9801ac88934cf2050dccc8f86a49f1a212c15a27a76ea76a494c3dd7e385",
+      "prior": "d01b825107a9ddedff6288a1a4b721847e89999aa476d4dbc7e2b7eab8c52851",
+      "record": {
+        "action": "add-shop",
+        "actor": "desk-admin",
+        "at": 1796141770,
+        "detail": {},
+        "subject": "tea"
+      },
+      "seq": 2
+    },
+    {
+      "digest": "d3f4dc777bc30b2794d36e22800ee6ae9dc0ec3a2b8b6bbe140fc8f7cf533aff",
+      "prior": "a93a9801ac88934cf2050dccc8f86a49f1a212c15a27a76ea76a494c3dd7e385",
+      "record": {
+        "action": "add-member",
+        "actor": "desk-admin",
+        "at": 1796141770,
+        "detail": {
+          "role": "intake",
+          "shop": null
+        },
+        "subject": "feed-alpha"
+      },
+      "seq": 3
+    },
+    {
+      "digest": "a10b446882ccb802176e0a083b2ef3c3c9344bf5bd81c5a7cdbee988c2bcfff0",
+      "prior": "d3f4dc777bc30b2794d36e22800ee6ae9dc0ec3a2b8b6bbe140fc8f7cf533aff",
+      "record": {
+        "action": "add-member",
+        "actor": "desk-admin",
+        "at": 1796141770,
+        "detail": {
+          "role": "intake",
+          "shop": null
+        },
+        "subject": "feed-beta"
+      },
+      "seq": 4
+    },
+    {
+      "digest": "e2adc1b6904a8bc59c95f12a760ece14fce96e1b45a367080187ee9198479c79",
+      "prior": "a10b446882ccb802176e0a083b2ef3c3c9344bf5bd81c5a7cdbee988c2bcfff0",
+      "record": {
+        "action": "add-member",
+        "actor": "desk-admin",
+        "at": 1796141770,
+        "detail": {
+          "role": "intake",
+          "shop": null
+        },
+        "subject": "recon-clerk"
+      },
+      "seq": 5
+    },
+    {
+      "digest": "b127fa6018363a5158401ef417e63886e02bbae19e287683262e4931091d443b",
+      "prior": "e2adc1b6904a8bc59c95f12a760ece14fce96e1b45a367080187ee9198479c79",
+      "record": {
+        "action": "add-member",
+        "actor": "desk-admin",
+        "at": 1796141770,
+        "detail": {
+          "role": "investigator",
+          "shop": null
+        },
+        "subject": "investigator"
+      },
+      "seq": 6
+    },
+    {
+      "digest": "058b614df0c008d274517b2687386e9fba5dd93aaa7d8a8320f3bd3cdc03bd56",
+      "prior": "b127fa6018363a5158401ef417e63886e02bbae19e287683262e4931091d443b",
+      "record": {
+        "action": "add-member",
+        "actor": "desk-admin",
+        "at": 1796141770,
+        "detail": {
+          "role": "adjudicator",
+          "shop": null
+        },
+        "subject": "judge-alpha"
+      },
+      "seq": 7
+    },
+    {
+      "digest": "4dfd37fd22b163f8256742b1e0da7609ecc220e734f7628a00b3156d7805aa79",
+      "prior": "058b614df0c008d274517b2687386e9fba5dd93aaa7d8a8320f3bd3cdc03bd56",
+      "record": {
+        "action": "add-member",
+        "actor": "desk-admin",
+        "at": 1796141770,
+        "detail": {
+          "role": "adjudicator",
+          "shop": null
+        },
+        "subject": "judge-beta"
+      },
+      "seq": 8
+    },
+    {
+      "digest": "1187308e57479258bf03d3370d42945cb0e50d01c86eed7a447b0ef3cbb30134",
+      "prior": "4dfd37fd22b163f8256742b1e0da7609ecc220e734f7628a00b3156d7805aa79",
+      "record": {
+        "action": "add-member",
+        "actor": "desk-admin",
+        "at": 1796141770,
+        "detail": {
+          "role": "adjudicator",
+          "shop": null
+        },
+        "subject": "appeal-judge"
+      },
+      "seq": 9
+    },
+    {
+      "digest": "1966489ff7097aa651fd7dd62b095ccd85af10a8d6d23860337bd1f3544bb489",
+      "prior": "1187308e57479258bf03d3370d42945cb0e50d01c86eed7a447b0ef3cbb30134",
+      "record": {
+        "action": "add-member",
+        "actor": "desk-admin",
+        "at": 1796141770,
+        "detail": {
+          "role": "auditor",
+          "shop": null
+        },
+        "subject": "auditor"
+      },
+      "seq": 10
+    },
+    {
+      "digest": "ef01930a5eb10bd7619fd8031a93d89bf714285640e6471df44cf21508afbd28",
+      "prior": "1966489ff7097aa651fd7dd62b095ccd85af10a8d6d23860337bd1f3544bb489",
+      "record": {
+        "action": "add-member",
+        "actor": "desk-admin",
+        "at": 1796141770,
+        "detail": {
+          "role": "seller",
+          "shop": "tea"
+        },
+        "subject": "seller-tea"
+      },
+      "seq": 11
+    },
+    {
+      "digest": "14f169e8e8a940889d4ad5a6466f2fdcfdb001146b0f354e69e59b1261d529e4",
+      "prior": "ef01930a5eb10bd7619fd8031a93d89bf714285640e6471df44cf21508afbd28",
+      "record": {
+        "action": "register-stream",
+        "actor": "desk-admin",
+        "at": 1796141770,
+        "detail": {
+          "commitment": "9d3124852393194478d3c2ee49ebffa47da458a550ba60a1c634bf979321e6e6",
+          "kind": "delivery",
+          "shop": "tea"
+        },
+        "subject": "alpha-orders"
+      },
+      "seq": 12
+    },
+    {
+      "digest": "73a9c0c5acb5cec6fcd81a25840954b983fa2eb053849072b09284c279e6265e",
+      "prior": "14f169e8e8a940889d4ad5a6466f2fdcfdb001146b0f354e69e59b1261d529e4",
+      "record": {
+        "action": "register-stream",
+        "actor": "desk-admin",
+        "at": 1796141770,
+        "detail": {
+          "commitment": "aa2afc8adb33024f92dcd53b5257eccd9b2485a1ff9eeaa92ea27f2806438e03",
+          "kind": "review",
+          "shop": "tea"
+        },
+        "subject": "alpha-reviews"
+      },
+      "seq": 13
+    },
+    {
+      "digest": "ab094634f0cbb21b9e5a7ba173e7cf89d61180817412b7dace6b0fedb7929abe",
+      "prior": "73a9c0c5acb5cec6fcd81a25840954b983fa2eb053849072b09284c279e6265e",
+      "record": {
+        "action": "register-stream",
+        "actor": "desk-admin",
+        "at": 1796141770,
+        "detail": {
+          "commitment": "f8221df2883066eb33387d0a7cdf7a0017ba0af14611226cb25618cef9b77337",
+          "kind": "delivery",
+          "shop": "tea"
+        },
+        "subject": "beta-orders"
+      },
+      "seq": 14
+    },
+    {
+      "digest": "462d4b8e1bd89c6f59a6c32a2f7a84f928d932ccd76be2f9469158ee75c45775",
+      "prior": "ab094634f0cbb21b9e5a7ba173e7cf89d61180817412b7dace6b0fedb7929abe",
+      "record": {
+        "action": "register-stream",
+        "actor": "desk-admin",
+        "at": 1796141770,
+        "detail": {
+          "commitment": "93296e8f24a4062fb8afb6a5e6380d46c9ad8276a4a9a6051790a2b930e0e74b",
+          "kind": "review",
+          "shop": "tea"
+        },
+        "subject": "beta-reviews"
+      },
+      "seq": 15
+    },
+    {
+      "digest": "3003955c1561c3f78065ece0a7a1d52fadfd98ac3ca8e190ec93987ca91c18a2",
+      "prior": "462d4b8e1bd89c6f59a6c32a2f7a84f928d932ccd76be2f9469158ee75c45775",
+      "record": {
+        "action": "register-delivery",
+        "actor": "feed-alpha",
+        "at": 1796141770,
+        "detail": {
+          "shop": "tea"
+        },
+        "subject": "cred-alpha-01"
+      },
+      "seq": 16
+    },
+    {
+      "digest": "2ab3e3bac8520c517b39a30b2339bbfbbb11ce108ecb7496ff5023a93f969328",
+      "prior": "3003955c1561c3f78065ece0a7a1d52fadfd98ac3ca8e190ec93987ca91c18a2",
+      "record": {
+        "action": "register-delivery",
+        "actor": "feed-alpha",
+        "at": 1796141770,
+        "detail": {
+          "shop": "tea"
+        },
+        "subject": "cred-alpha-7781"
+      },
+      "seq": 17
+    },
+    {
+      "digest": "cb54316f5d1d920fc1479a2ffdb6bc954f099d2765976f23b5a5566658b0559c",
+      "prior": "2ab3e3bac8520c517b39a30b2339bbfbbb11ce108ecb7496ff5023a93f969328",
+      "record": {
+        "action": "register-delivery",
+        "actor": "feed-alpha",
+        "at": 1796141770,
+        "detail": {
+          "shop": "tea"
+        },
+        "subject": "cred-alpha-03"
+      },
+      "seq": 18
+    },
+    {
+      "digest": "3a88b5c922a13b95e349a5d2713e4f3745496ae3bee81a916c074680b128faa9",
+      "prior": "cb54316f5d1d920fc1479a2ffdb6bc954f099d2765976f23b5a5566658b0559c",
+      "record": {
+        "action": "receive-source",
+        "actor": "feed-alpha",
+        "at": 1796141770,
+        "detail": {
+          "count": 3,
+          "digest": "464851a99d2d4f138e1bfd7db726afa325dda18c7075b42d40cc1e219312734f",
+          "sequence": 1
+        },
+        "subject": "alpha-orders"
+      },
+      "seq": 19
+    },
+    {
+      "digest": "27d672303aafea44757600a4bef85ee5913af1633877a82b6415d57ea4a3ebbf",
+      "prior": "3a88b5c922a13b95e349a5d2713e4f3745496ae3bee81a916c074680b128faa9",
+      "record": {
+        "action": "register-delivery",
+        "actor": "feed-beta",
+        "at": 1796141770,
+        "detail": {
+          "shop": "tea"
+        },
+        "subject": "cred-beta-01"
+      },
+      "seq": 20
+    },
+    {
+      "digest": "50b2e583b6ca792e3c93e1a04ae3c6ea141d7d26a40d41574129948a6166b342",
+      "prior": "27d672303aafea44757600a4bef85ee5913af1633877a82b6415d57ea4a3ebbf",
+      "record": {
+        "action": "register-delivery",
+        "actor": "feed-beta",
+        "at": 1796141770,
+        "detail": {
+          "shop": "tea"
+        },
+        "subject": "cred-beta-4409"
+      },
+      "seq": 21
+    },
+    {
+      "digest": "b4f0ede9e5507287fc243e4908a9785b3a4de352d0922e434854ebbd385b6942",
+      "prior": "50b2e583b6ca792e3c93e1a04ae3c6ea141d7d26a40d41574129948a6166b342",
+      "record": {
+        "action": "register-delivery",
+        "actor": "feed-beta",
+        "at": 1796141770,
+        "detail": {
+          "shop": "tea"
+        },
+        "subject": "cred-beta-03"
+      },
+      "seq": 22
+    },
+    {
+      "digest": "653bd754c0e57d7c5ef40e55b489acfa9fcef701d2ac55152d2db8ef1d634b13",
+      "prior": "b4f0ede9e5507287fc243e4908a9785b3a4de352d0922e434854ebbd385b6942",
+      "record": {
+        "action": "receive-source",
+        "actor": "feed-beta",
+        "at": 1796141770,
+        "detail": {
+          "count": 3,
+          "digest": "a20d2316a465ce803663101c6431152a23325e015150b8fbdad8e18715a7f3dc",
+          "sequence": 1
+        },
+        "subject": "beta-orders"
+      },
+      "seq": 23
+    },
+    {
+      "digest": "22a5844f8bdb59c6a7b25779ff8abdd2dd362b0bd374671c0b69b54cd363a03e",
+      "prior": "653bd754c0e57d7c5ef40e55b489acfa9fcef701d2ac55152d2db8ef1d634b13",
+      "record": {
+        "action": "receive-review",
+        "actor": "feed-alpha",
+        "at": 1796141770,
+        "detail": {
+          "fingerprint": "f1a7cb5e3d7eaabbbe317e72ab00af1da6aae2e265657d7161730c8c7bb07001",
+          "shop": "tea"
+        },
+        "subject": "rv-alpha-1"
+      },
+      "seq": 24
+    },
+    {
+      "digest": "33ce1c6979ee5df7b4f04c40c82453771c0567894776fb1b6d64e610d714bcc5",
+      "prior": "22a5844f8bdb59c6a7b25779ff8abdd2dd362b0bd374671c0b69b54cd363a03e",
+      "record": {
+        "action": "receive-review",
+        "actor": "feed-alpha",
+        "at": 1796141770,
+        "detail": {
+          "fingerprint": "30db773c42054f4b6cd26bbe7c29acd334aa095d752d7ade2b5dffb5b8ccee8d",
+          "shop": "tea"
+        },
+        "subject": "rv-dup-alpha"
+      },
+      "seq": 25
+    },
+    {
+      "digest": "0743b2d2b361435ff16b7e277455eb1db175beaee0f0f8aa5a6fbecc53606e06",
+      "prior": "33ce1c6979ee5df7b4f04c40c82453771c0567894776fb1b6d64e610d714bcc5",
+      "record": {
+        "action": "receive-batch",
+        "actor": "feed-alpha",
+        "at": 1796141770,
+        "detail": {
+          "count": 2,
+          "digest": "5a49607d8d3bea37a677df0810a61dc0e3c0130cdd511d6d10eb2e4e824b9beb"
+        },
+        "subject": "auth-8b4c4e6d9957f4777e400e52854f7ec7beece55432465ff8"
+      },
+      "seq": 26
+    },
+    {
+      "digest": "eef6449207d31f68d82018134306d35e8bd64807c7336887fdd94c04989e06c4",
+      "prior": "0743b2d2b361435ff16b7e277455eb1db175beaee0f0f8aa5a6fbecc53606e06",
+      "record": {
+        "action": "receive-source",
+        "actor": "feed-alpha",
+        "at": 1796141770,
+        "detail": {
+          "count": 2,
+          "digest": "1ebe87e58b92f93d492fbc577e1444b44bb32271f3766f2af74ef679edcf6e74",
+          "sequence": 1
+        },
+        "subject": "alpha-reviews"
+      },
+      "seq": 27
+    },
+    {
+      "digest": "73df40dbc46a59fc3ff108bf30467d787f7ee95bf8f6ebf5970b23b23218cca7",
+      "prior": "eef6449207d31f68d82018134306d35e8bd64807c7336887fdd94c04989e06c4",
+      "record": {
+        "action": "receive-review",
+        "actor": "feed-alpha",
+        "at": 1796141770,
+        "detail": {
+          "fingerprint": "f550d14052cdafe68ac847e91c5d3c3c36097def8c68f8a3c0bd5e4eda12fc8d",
+          "shop": "tea"
+        },
+        "subject": "rv-alpha-3"
+      },
+      "seq": 28
+    },
+    {
+      "digest": "7d929165d225af88c1ad4885032577fd447cc669af69426e94b9787520bfae30",
+      "prior": "73df40dbc46a59fc3ff108bf30467d787f7ee95bf8f6ebf5970b23b23218cca7",
+      "record": {
+        "action": "receive-batch",
+        "actor": "feed-alpha",
+        "at": 1796141770,
+        "detail": {
+          "count": 1,
+          "digest": "c7efb099b0967b56e0da4a0d42fda35267efcef4235fd021c8c3347b7ac98300"
+        },
+        "subject": "auth-63f6d732d362661d9484a2bed111d1d40d5e3f4e0372c294"
+      },
+      "seq": 29
+    },
+    {
+      "digest": "70e8714a4da774818668cbde7115b8eb62def1aafb3b1282b525101fcf77330e",
+      "prior": "7d929165d225af88c1ad4885032577fd447cc669af69426e94b9787520bfae30",
+      "record": {
+        "action": "receive-source",
+        "actor": "feed-alpha",
+        "at": 1796141770,
+        "detail": {
+          "count": 1,
+          "digest": "68ff6093cbb9fc9917c7815a17825d64e847e95b0cfe28f060090d1c1c3f00b9",
+          "sequence": 2
+        },
+        "subject": "alpha-reviews"
+      },
+      "seq": 30
+    },
+    {
+      "digest": "a3f89c89f5c267ee47dc204c36e3346d04ddccaabbb1730961c982d6b6701b38",
+      "prior": "70e8714a4da774818668cbde7115b8eb62def1aafb3b1282b525101fcf77330e",
+      "record": {
+        "action": "receive-review",
+        "actor": "feed-beta",
+        "at": 1796141770,
+        "detail": {
+          "fingerprint": "b4678ea248b04154a7407907e59ac5d6450880abb651c54ce295e570dcc70e66",
+          "shop": "tea"
+        },
+        "subject": "rv-beta-1"
+      },
+      "seq": 31
+    },
+    {
+      "digest": "bc199dbe80728ae2c46bbf28d6946720302ecba10ccddda1bf20ed0d7c1015d6",
+      "prior": "a3f89c89f5c267ee47dc204c36e3346d04ddccaabbb1730961c982d6b6701b38",
+      "record": {
+        "action": "receive-review",
+        "actor": "feed-beta",
+        "at": 1796141770,
+        "detail": {
+          "fingerprint": "e2ce9608fb52ffb224193125bbeb1fde434b1e243af6a54a52ff5df52f3d171c",
+          "shop": "tea"
+        },
+        "subject": "rv-dup-beta"
+      },
+      "seq": 32
+    },
+    {
+      "digest": "717e208dd5d2dc3b1681746b350070d41df7d4ab43a82e1dc34aede9ac795b6f",
+      "prior": "bc199dbe80728ae2c46bbf28d6946720302ecba10ccddda1bf20ed0d7c1015d6",
+      "record": {
+        "action": "receive-batch",
+        "actor": "feed-beta",
+        "at": 1796141770,
+        "detail": {
+          "count": 2,
+          "digest": "caf84677d53c04003b0a72779f2f63e7e8e46264baf9ba11075c637cb393282f"
+        },
+        "subject": "auth-974ba6200a51e2519e22ec3ed527a35894d9916e819ce072"
+      },
+      "seq": 33
+    },
+    {
+      "digest": "997bbe26fc7c18a1479feb2c60ee2be28a1f4c4cb533370b6353d91bd135c567",
+      "prior": "717e208dd5d2dc3b1681746b350070d41df7d4ab43a82e1dc34aede9ac795b6f",
+      "record": {
+        "action": "receive-source",
+        "actor": "feed-beta",
+        "at": 1796141770,
+        "detail": {
+          "count": 2,
+          "digest": "fb24275f8736191df01939ed304308e127b34ac4b9d687bec212f026dae791b7",
+          "sequence": 1
+        },
+        "subject": "beta-reviews"
+      },
+      "seq": 34
+    },
+    {
+      "digest": "1ca6a4a616ac84b2a9b0ecac771650a85d276f53f73b9a532622c7b97b9f0cfb",
+      "prior": "997bbe26fc7c18a1479feb2c60ee2be28a1f4c4cb533370b6353d91bd135c567",
+      "record": {
+        "action": "receive-review",
+        "actor": "feed-beta",
+        "at": 1796141771,
+        "detail": {
+          "fingerprint": "72930ba3fd034c87e33402e89205f3a7a359845ce441a28ae38db7cf77989f74",
+          "shop": "tea"
+        },
+        "subject": "rv-beta-3"
+      },
+      "seq": 35
+    },
+    {
+      "digest": "df77aa2a3d5df51e10de2b48b99cb98bb4991b787f6d5893025280cfa4493999",
+      "prior": "1ca6a4a616ac84b2a9b0ecac771650a85d276f53f73b9a532622c7b97b9f0cfb",
+      "record": {
+        "action": "receive-batch",
+        "actor": "feed-beta",
+        "at": 1796141771,
+        "detail": {
+          "count": 1,
+          "digest": "cd2b917cd0bd2a2114baa0605b85aa11c9d31f5ea7e4e2810950397abc8719d3"
+        },
+        "subject": "auth-f9d7811984cf8041cf8a1fc28f275ba3491cbf3c66fb84a5"
+      },
+      "seq": 36
+    },
+    {
+      "digest": "b49d0ba4723c9ffbfdb780834cbaafdf9c1ca8d318eae02d6b746a9c1a3f2372",
+      "prior": "df77aa2a3d5df51e10de2b48b99cb98bb4991b787f6d5893025280cfa4493999",
+      "record": {
+        "action": "receive-source",
+        "actor": "feed-beta",
+        "at": 1796141771,
+        "detail": {
+          "count": 1,
+          "digest": "c714870f04bc3769b7d64f5c16042c16f186b578960ff06c0b90e1682af7a1ed",
+          "sequence": 2
+        },
+        "subject": "beta-reviews"
+      },
+      "seq": 37
+    },
+    {
+      "digest": "a912b9c505356dd77eb14294996534b08901e6e8c422bd324b19f8511d4009bb",
+      "prior": "b49d0ba4723c9ffbfdb780834cbaafdf9c1ca8d318eae02d6b746a9c1a3f2372",
+      "record": {
+        "action": "publish-score",
+        "actor": "auditor",
+        "at": 1796141771,
+        "detail": {
+          "cursor": 6,
+          "digest": "ece995c4a60c2d0b7ed959d4a56e71900d099b83be14e266bd04616696d96c38",
+          "shop": "tea"
+        },
+        "subject": "pub-01-baseline"
+      },
+      "seq": 38
+    },
+    {
+      "digest": "b53ff88172cfd957a9ded37e6ac8cfaab6e4b0203940de4ea4ab698244a36e73",
+      "prior": "a912b9c505356dd77eb14294996534b08901e6e8c422bd324b19f8511d4009bb",
+      "record": {
+        "action": "open-case",
+        "actor": "investigator",
+        "at": 1796141771,
+        "detail": {
+          "count": 3,
+          "shop": "tea"
+        },
+        "subject": "case-alpha-cluster"
+      },
+      "seq": 39
+    },
+    {
+      "digest": "17c1a4aa992946def18f9ade27610ddcdb0cad5745bde76896fe61c04852d2dc",
+      "prior": "b53ff88172cfd957a9ded37e6ac8cfaab6e4b0203940de4ea4ab698244a36e73",
+      "record": {
+        "action": "open-case",
+        "actor": "investigator",
+        "at": 1796141771,
+        "detail": {
+          "count": 1,
+          "shop": "tea"
+        },
+        "subject": "case-beta-dup"
+      },
+      "seq": 40
+    },
+    {
+      "digest": "f42a52439d8cd7fa8cdacfbab98a3078fe5fc10599163936f1a36cdfd7a7243d",
+      "prior": "17c1a4aa992946def18f9ade27610ddcdb0cad5745bde76896fe61c04852d2dc",
+      "record": {
+        "action": "submit-evidence",
+        "actor": "recon-clerk",
+        "at": 1796141771,
+        "detail": {
+          "case": "case-alpha-cluster",
+          "digest": "b4b39c6988fcfd93713c7fb6d74ac142757cbffd37400f535d03b8e6c8d121cb",
+          "review": "rv-dup-alpha"
+        },
+        "subject": "ev-merge-alpha"
+      },
+      "seq": 41
+    },
+    {
+      "digest": "ebaf1d7bb7b7b506a2f946b57a6247b3ebbb1627b3e690f1cd3b8483b8387ed3",
+      "prior": "f42a52439d8cd7fa8cdacfbab98a3078fe5fc10599163936f1a36cdfd7a7243d",
+      "record": {
+        "action": "rule-case",
+        "actor": "judge-alpha",
+        "at": 1796141771,
+        "detail": {
+          "digest": "51e2357a08d27617309896e62114bb55652df2df2b19552a238bb38ab8b37a16",
+          "shop": "tea"
+        },
+        "subject": "case-alpha-cluster"
+      },
+      "seq": 42
+    },
+    {
+      "digest": "8a26cba73567b92c42c7f5b26b43d866fe20b6f601739ea4de90ad1c2d4fd85a",
+      "prior": "ebaf1d7bb7b7b506a2f946b57a6247b3ebbb1627b3e690f1cd3b8483b8387ed3",
+      "record": {
+        "action": "publish-score",
+        "actor": "auditor",
+        "at": 1796141771,
+        "detail": {
+          "cursor": 7,
+          "digest": "52fbe15d7a1e970cb66b38f1872f245c8cafa043b3e4d206f04bd6d535746bd6",
+          "shop": "tea"
+        },
+        "subject": "pub-02-merge-alpha"
+      },
+      "seq": 43
+    },
+    {
+      "digest": "76feddad2a9863fb766376e63f7ea892cb27645496f57ae68d3a460d1ab041c5",
+      "prior": "8a26cba73567b92c42c7f5b26b43d866fe20b6f601739ea4de90ad1c2d4fd85a",
+      "record": {
+        "action": "submit-evidence",
+        "actor": "recon-clerk",
+        "at": 1796141771,
+        "detail": {
+          "case": "case-beta-dup",
+          "digest": "c72f02f0388e2a8cc50766f0d70a3d2c19a2046e5b56e16e33b04a9b81bbdb91",
+          "review": "rv-dup-beta"
+        },
+        "subject": "ev-merge-beta"
+      },
+      "seq": 44
+    },
+    {
+      "digest": "305d01962a09b81f48829f6437d5fc874506cecd7a019ad7c115207ddaa71583",
+      "prior": "76feddad2a9863fb766376e63f7ea892cb27645496f57ae68d3a460d1ab041c5",
+      "record": {
+        "action": "rule-case",
+        "actor": "judge-beta",
+        "at": 1796141771,
+        "detail": {
+          "digest": "fae5665afaafffcac0db40dcebff97e8944a64bea45158c3fbcb0df3cb75ff5e",
+          "shop": "tea"
+        },
+        "subject": "case-beta-dup"
+      },
+      "seq": 45
+    },
+    {
+      "digest": "782480ef22192cab7b14a42f4b6e965f47efd37027b7e3853fcae016ba0f53b0",
+      "prior": "305d01962a09b81f48829f6437d5fc874506cecd7a019ad7c115207ddaa71583",
+      "record": {
+        "action": "submit-appeal",
+        "actor": "seller-tea",
+        "at": 1796141771,
+        "detail": {
+          "case": "case-beta-dup",
+          "shop": "tea"
+        },
+        "subject": "ap-beta-01"
+      },
+      "seq": 46
+    },
+    {
+      "digest": "c02352dc33d5d5caba84d9c0b66b0eb1ca3fafb980678788d416d4fbc41f0c6b",
+      "prior": "782480ef22192cab7b14a42f4b6e965f47efd37027b7e3853fcae016ba0f53b0",
+      "record": {
+        "action": "correct-delivery",
+        "actor": "recon-clerk",
+        "at": 1796141771,
+        "detail": {
+          "delivery": "cred-beta-4409",
+          "shop": "tea",
+          "state": "revoked"
+        },
+        "subject": "corr-merge-beta"
+      },
+      "seq": 47
+    },
+    {
+      "digest": "50708d98beee02717f669a64086864626926728ee70beff38e59fd23a9a73960",
+      "prior": "c02352dc33d5d5caba84d9c0b66b0eb1ca3fafb980678788d416d4fbc41f0c6b",
+      "record": {
+        "action": "publish-score",
+        "actor": "auditor",
+        "at": 1796141772,
+        "detail": {
+          "cursor": 8,
+          "digest": "d5e76fd348c4e0d2b2b725acefbb42308c5a92da965fac8d5d57cdf9df405604",
+          "shop": "tea"
+        },
+        "subject": "pub-03-merge-both"
+      },
+      "seq": 48
+    },
+    {
+      "digest": "086cacc836a56adbb203307eafe325be6710dafd39794127c0104eca39af63c5",
+      "prior": "50708d98beee02717f669a64086864626926728ee70beff38e59fd23a9a73960",
+      "record": {
+        "action": "issue-notice",
+        "actor": "auditor",
+        "at": 1796141772,
+        "detail": {
+          "digest": "3f79f47fae72695f582610f562ad598a7b7d73d58a4349e229c3bc046bbfafb3",
+          "shop": "tea"
+        },
+        "subject": "notice-merge"
+      },
+      "seq": 49
+    },
+    {
+      "digest": "7cda9e1db1519131136118c3425a3a55c55fca62c04d49b046a0298d432dcb40",
+      "prior": "086cacc836a56adbb203307eafe325be6710dafd39794127c0104eca39af63c5",
+      "record": {
+        "action": "ack-notice",
+        "actor": "seller-tea",
+        "at": 1796141772,
+        "detail": {
+          "shop": "tea"
+        },
+        "subject": "notice-merge"
+      },
+      "seq": 50
+    },
+    {
+      "digest": "b95487c6c35f178f34ff5b557cc2968ac79cd584bd355584704dfebbe5f71b78",
+      "prior": "7cda9e1db1519131136118c3425a3a55c55fca62c04d49b046a0298d432dcb40",
+      "record": {
+        "action": "correct-delivery",
+        "actor": "recon-clerk",
+        "at": 1796141772,
+        "detail": {
+          "delivery": "cred-beta-4409",
+          "shop": "tea",
+          "state": "confirmed"
+        },
+        "subject": "corr-restore-beta"
+      },
+      "seq": 51
+    },
+    {
+      "digest": "33f9af4bc21fb441de3943d30cfddd51fcf571188fa985038beff64a20580f16",
+      "prior": "b95487c6c35f178f34ff5b557cc2968ac79cd584bd355584704dfebbe5f71b78",
+      "record": {
+        "action": "decide-appeal",
+        "actor": "appeal-judge",
+        "at": 1796141772,
+        "detail": {
+          "assessment": 11,
+          "decision": "reinstate",
+          "original": "fae5665afaafffcac0db40dcebff97e8944a64bea45158c3fbcb0df3cb75ff5e"
+        },
+        "subject": "ap-beta-01"
+      },
+      "seq": 52
+    },
+    {
+      "digest": "497e9f7d977de64cdecf2eda7a3eb4222ad5fefdc7aad209aa91726925b27d25",
+      "prior": "33f9af4bc21fb441de3943d30cfddd51fcf571188fa985038beff64a20580f16",
+      "record": {
+        "action": "submit-appeal",
+        "actor": "seller-tea",
+        "at": 1796141772,
+        "detail": {
+          "case": "case-alpha-cluster",
+          "shop": "tea"
+        },
+        "subject": "ap-alpha-01"
+      },
+      "seq": 53
+    },
+    {
+      "digest": "a5b4d8030766c891b92dc78f304d96b3ba21837567554ccaafb2b155356e2d80",
+      "prior": "497e9f7d977de64cdecf2eda7a3eb4222ad5fefdc7aad209aa91726925b27d25",
+      "record": {
+        "action": "decide-appeal",
+        "actor": "appeal-judge",
+        "at": 1796141772,
+        "detail": {
+          "assessment": 9,
+          "decision": "reinstate",
+          "original": "51e2357a08d27617309896e62114bb55652df2df2b19552a238bb38ab8b37a16"
+        },
+        "subject": "ap-alpha-01"
+      },
+      "seq": 54
+    },
+    {
+      "digest": "a763f0ba85335e1f791fd0587144d5ca7368012ad3ef3d0232010b4cbdf5c815",
+      "prior": "a5b4d8030766c891b92dc78f304d96b3ba21837567554ccaafb2b155356e2d80",
+      "record": {
+        "action": "publish-score",
+        "actor": "auditor",
+        "at": 1796141772,
+        "detail": {
+          "cursor": 10,
+          "digest": "419c7485c42d1b4f59f8e796523a4cbcfe0f21fdf5e1191539394011fbc113cb",
+          "shop": "tea"
+        },
+        "subject": "pub-04-corrected-restored"
+      },
+      "seq": 55
+    },
+    {
+      "digest": "2a423b83314c82af737034071e4086c379e74f580aeac116b9470f801bb24c11",
+      "prior": "a763f0ba85335e1f791fd0587144d5ca7368012ad3ef3d0232010b4cbdf5c815",
+      "record": {
+        "action": "issue-notice",
+        "actor": "auditor",
+        "at": 1796141772,
+        "detail": {
+          "digest": "3406d7f7b405280d70d3cfcc42fe469569b65a3a2938d3f7f5701ba042478fbf",
+          "shop": "tea"
+        },
+        "subject": "notice-correction"
+      },
+      "seq": 56
+    },
+    {
+      "digest": "ea6827209e1d2f613bb9d29ecd968bc38f3d7d99f4daa94387cf02b53386231a",
+      "prior": "2a423b83314c82af737034071e4086c379e74f580aeac116b9470f801bb24c11",
+      "record": {
+        "action": "ack-notice",
+        "actor": "seller-tea",
+        "at": 1796141772,
+        "detail": {
+          "shop": "tea"
+        },
+        "subject": "notice-correction"
+      },
+      "seq": 57
+    }
+  ],
+  "prior": "0000000000000000000000000000000000000000000000000000000000000000"
+}

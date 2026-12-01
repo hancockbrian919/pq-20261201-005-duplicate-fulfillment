@@ -1,0 +1,7 @@
+{
+  "id": "alpha-orders",
+  "owner": "feed-alpha",
+  "kind": "delivery",
+  "shop": "tea",
+  "commitment": "9d3124852393194478d3c2ee49ebffa47da458a550ba60a1c634bf979321e6e6"
+}

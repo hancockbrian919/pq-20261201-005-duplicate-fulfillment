@@ -1,0 +1,7 @@
+{
+  "id": "beta-orders",
+  "owner": "feed-beta",
+  "kind": "delivery",
+  "shop": "tea",
+  "commitment": "f8221df2883066eb33387d0a7cdf7a0017ba0af14611226cb25618cef9b77337"
+}

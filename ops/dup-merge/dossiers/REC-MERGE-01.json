@@ -1,0 +1,31 @@
+{
+  "dossier": "REC-MERGE-01",
+  "kind": "independent-reconciliation",
+  "created_utc": "2026-12-01T16:16:10Z",
+  "shop": "tea",
+  "conclusion": "same-actual-fulfillment",
+  "target_fulfillment": "F-7781",
+  "lead_only": [
+    "C0 同文案（NFKC 归一后完全相同）",
+    "观测时间相近（跨度 1500 秒）"
+  ],
+  "proof_basis": [
+    "两凭据绑定同一商家 tea、同一消费者代号 guest-7781、同一服务 tea-set",
+    "alpha 凭据 cred-alpha-7781 编号与确认时点 2026-12-01T14:46:10Z（epoch 1796136370）",
+    "beta 凭据 cred-beta-4409 编号与确认时点 2026-12-01T15:11:10Z（epoch 1796137870，晚 1500 秒）",
+    "双方核销/结算链路比对指向同一笔到店履约 F-7781；编号不同、确认时点不同"
+  ],
+  "records_preserved": {
+    "rv-dup-alpha": {
+      "fingerprint": "30db773c42054f4b6cd26bbe7c29acd334aa095d752d7ade2b5dffb5b8ccee8d",
+      "source_import_digest": "1ebe87e58b92f93d492fbc577e1444b44bb32271f3766f2af74ef679edcf6e74",
+      "delivery_import_digest": "464851a99d2d4f138e1bfd7db726afa325dda18c7075b42d40cc1e219312734f"
+    },
+    "rv-dup-beta": {
+      "fingerprint": "e2ce9608fb52ffb224193125bbeb1fde434b1e243af6a54a52ff5df52f3d171c",
+      "source_import_digest": "fb24275f8736191df01939ed304308e127b34ac4b9d687bec212f026dae791b7",
+      "delivery_import_digest": "a20d2316a465ce803663101c6431152a23325e015150b8fbdad8e18715a7f3dc"
+    }
+  },
+  "requested_handling": "在各自案件中以独立证据调整重复计分资格；不删除任何原始记录；已裁决一侧不因另一侧同源来件自动恢复。"
+}

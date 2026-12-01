@@ -1,0 +1,6 @@
+{
+  "id": "corr-restore-beta",
+  "delivery": "cred-beta-4409",
+  "state": "confirmed",
+  "reason": "登记更正 REC-CORRECT-02：取得两次分别履约的可靠证据（ORD-F7781-A/ORD-F7781-B、SETTLE-A/B 与两次独立核销会话），更正 REC-MERGE-01 的同一归属；cred-beta-4409 恢复 confirmed。原裁决与已发评分不改写，贡献恢复经本评价自己的申诉办理。"
+}

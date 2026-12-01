@@ -1,0 +1,19 @@
+{
+  "stream": "beta-reviews",
+  "edition": 1,
+  "sequence": 2,
+  "previous": "fb24275f8736191df01939ed304308e127b34ac4b9d687bec212f026dae791b7",
+  "occasion": 1796139670,
+  "items": [
+    {
+      "id": "rv-beta-3",
+      "shop": "tea",
+      "customer": "guest-beta-3",
+      "service": "tea-set",
+      "stars": 2,
+      "comment": "合成夜间饮品：出杯速度正常",
+      "observed": 1796139670,
+      "delivery": "cred-beta-03"
+    }
+  ]
+}

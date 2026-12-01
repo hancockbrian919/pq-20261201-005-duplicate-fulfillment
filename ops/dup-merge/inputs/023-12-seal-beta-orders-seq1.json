@@ -1,0 +1,30 @@
+{
+  "stream": "beta-orders",
+  "edition": 1,
+  "sequence": 1,
+  "previous": null,
+  "occasion": 1796139670,
+  "items": [
+    {
+      "id": "cred-beta-01",
+      "shop": "tea",
+      "customer": "guest-beta-1",
+      "service": "tea-set",
+      "completed": 1796133370
+    },
+    {
+      "id": "cred-beta-4409",
+      "shop": "tea",
+      "customer": "guest-7781",
+      "service": "tea-set",
+      "completed": 1796137870
+    },
+    {
+      "id": "cred-beta-03",
+      "shop": "tea",
+      "customer": "guest-beta-3",
+      "service": "tea-set",
+      "completed": 1796139370
+    }
+  ]
+}

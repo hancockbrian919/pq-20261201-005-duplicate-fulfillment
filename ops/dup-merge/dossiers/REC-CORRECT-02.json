@@ -1,0 +1,14 @@
+{
+  "dossier": "REC-CORRECT-02",
+  "kind": "independent-correction",
+  "created_utc": "2026-12-01T16:17:10Z",
+  "shop": "tea",
+  "supersedes": "REC-MERGE-01",
+  "conclusion": "two-separate-fulfillments",
+  "evidence": [
+    "独立结算流水 SETTLE-A-7781 对应订单 ORD-F7781-A，alpha 凭据 cred-alpha-7781，核销确认 2026-12-01T14:46:10Z",
+    "独立结算流水 SETTLE-B-4409 对应订单 ORD-F7781-B，beta 凭据 cred-beta-4409，核销确认 2026-12-01T15:11:10Z（晚 1500 秒，独立核销会话）",
+    "两笔订单号、两条结算、两次核销会话均可独立核验；同一消费者 guest-7781 当日两次到店"
+  ],
+  "correction_principle": "更正先前归属；经各条自己的申诉按当前可核验事实恢复贡献；已发布评分 pub-01/02/03 与两份独立裁决摘要不改写。"
+}

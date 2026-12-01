@@ -1,0 +1,10 @@
+{
+  "id": "case-alpha-cluster",
+  "shop": "tea",
+  "reviews": [
+    "rv-alpha-1",
+    "rv-dup-alpha",
+    "rv-alpha-3"
+  ],
+  "purpose": "合并对账前线索核查：alpha 来源三条同文案、近时间评价"
+}

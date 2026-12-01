@@ -1,0 +1,9 @@
+{
+  "id": "ev-merge-beta",
+  "case": "case-beta-dup",
+  "review": "rv-dup-beta",
+  "review_digest": "e2ce9608fb52ffb224193125bbeb1fde434b1e243af6a54a52ff5df52f3d171c",
+  "kind": "source-disavowed",
+  "observed": 1796141270,
+  "note": "REC-MERGE-01 对账的 beta 侧独立核验：cred-beta-4409 对应 F-7781 的第二条凭据，与 cred-alpha-7781 同一次实际履约；绑定原评价摘要 e2ce9608fb52…；请认定 rv-dup-beta 不具独立计分资格。"
+}

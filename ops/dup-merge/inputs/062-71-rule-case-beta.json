@@ -1,0 +1,13 @@
+{
+  "id": "case-beta-dup",
+  "decisions": [
+    {
+      "review": "rv-dup-beta",
+      "evidence": "463e127d3232e5d8dd7c064422f77ed7899af7315b3a48966ffdf15e831f475c",
+      "action": "exclude",
+      "basis": "verified-ineligible",
+      "source": "c72f02f0388e2a8cc50766f0d70a3d2c19a2046e5b56e16e33b04a9b81bbdb91",
+      "note": "依据 ev-merge-beta 与 REC-MERGE-01 排除同一履约的重复计分资格"
+    }
+  ]
+}

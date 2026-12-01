@@ -1,0 +1,30 @@
+{
+  "notice": {
+    "after": {
+      "counted_reviews": 6,
+      "rating": "3.67",
+      "weight": 24,
+      "weighted": 88
+    },
+    "before": {
+      "counted_reviews": 4,
+      "rating": "3.25",
+      "weight": 16,
+      "weighted": 52
+    },
+    "causes": [
+      {
+        "changes": 2,
+        "difference": 8,
+        "reason": "purchase-verified",
+        "score_difference": 36
+      }
+    ],
+    "previous": "pub-03-merge-both",
+    "previous_digest": "d5e76fd348c4e0d2b2b725acefbb42308c5a92da965fac8d5d57cdf9df405604",
+    "publication": "pub-04-corrected-restored",
+    "publication_digest": "419c7485c42d1b4f59f8e796523a4cbcfe0f21fdf5e1191539394011fbc113cb",
+    "shop": "tea"
+  },
+  "expected": "3406d7f7b405280d70d3cfcc42fe469569b65a3a2938d3f7f5701ba042478fbf"
+}

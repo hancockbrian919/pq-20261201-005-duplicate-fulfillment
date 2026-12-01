@@ -1,0 +1,13 @@
+{
+  "id": "case-beta-dup",
+  "decisions": [
+    {
+      "review": "rv-dup-beta",
+      "evidence": "463e127d3232e5d8dd7c064422f77ed7899af7315b3a48966ffdf15e831f475c",
+      "action": "exclude",
+      "basis": "verified-ineligible",
+      "source": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "note": "仅依据同文相似与接近时间尝试排除，且引用不存在的证据"
+    }
+  ]
+}

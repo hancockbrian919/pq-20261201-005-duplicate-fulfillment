@@ -1,0 +1,29 @@
+{
+  "stream": "beta-reviews",
+  "edition": 1,
+  "sequence": 1,
+  "previous": null,
+  "occasion": 1796138470,
+  "items": [
+    {
+      "id": "rv-beta-1",
+      "shop": "tea",
+      "customer": "guest-beta-1",
+      "service": "tea-set",
+      "stars": 4,
+      "comment": "合成早茶套餐：分量与菜单描述一致",
+      "observed": 1796134570,
+      "delivery": "cred-beta-01"
+    },
+    {
+      "id": "rv-dup-beta",
+      "shop": "tea",
+      "customer": "guest-7781",
+      "service": "tea-set",
+      "stars": 5,
+      "comment": "合成到店履约：同文案模板的核销与出餐体验",
+      "observed": 1796138470,
+      "delivery": "cred-beta-4409"
+    }
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "packet": {
+    "case": {
+      "closed": 1796141771,
+      "decided_by": "judge-alpha",
+      "id": "case-alpha-cluster",
+      "opened": 1796141771,
+      "opened_by": "investigator",
+      "policy": 1,
+      "ruling_digest": "51e2357a08d27617309896e62114bb55652df2df2b19552a238bb38ab8b37a16",
+      "shop": "tea"
+    },
+    "created": 1796141771,
+    "findings": [
+      {
+        "action": "retain",
+        "appeal": null,
+        "assessment": {
+          "checked": 1796141771,
+          "digest": "f252c1aba470bb7076bc26dfdd1aae4c8e0b97520b97fd4c1b2460f87f724012",
+          "id": 7,
+          "purchase": "verified",
+          "related_count": 3,
+          "signals": [
+            "similar-evidence"
+          ]
+        },
+        "basis": "legitimate",
+        "effect": {
+          "reason": "purchase-verified",
+          "version": 1,
+          "weight": 4
+        },
+        "review": "rv-alpha-1",
+        "review_digest": "f1a7cb5e3d7eaabbbe317e72ab00af1da6aae2e265657d7161730c8c7bb07001",
+        "source": null,
+        "stars": 5
+      },
+      {
+        "action": "retain",
+        "appeal": null,
+        "assessment": {
+          "checked": 1796141771,
+          "digest": "476119006c5246030ea721f180fba23d875302aeece8b106609eee2261db3d49",
+          "id": 8,
+          "purchase": "verified",
+          "related_count": 3,
+          "signals": [
+            "similar-evidence"
+          ]
+        },
+        "basis": "legitimate",
+        "effect": {
+          "reason": "purchase-verified",
+          "version": 1,
+          "weight": 4
+        },
+        "review": "rv-alpha-3",
+        "review_digest": "f550d14052cdafe68ac847e91c5d3c3c36097def8c68f8a3c0bd5e4eda12fc8d",
+        "source": null,
+        "stars": 2
+      },
+      {
+        "action": "exclude",
+        "appeal": null,
+        "assessment": {
+          "checked": 1796141771,
+          "digest": "6c3e0b865ff31d5086125f1176ebdf03b2b8e07d4f2a5f328ab11791f0a3b84d",
+          "id": 9,
+          "purchase": "verified",
+          "related_count": 3,
+          "signals": [
+            "similar-evidence"
+          ]
+        },
+        "basis": "verified-ineligible",
+        "effect": {
+          "reason": "case-excluded",
+          "version": 2,
+          "weight": 0
+        },
+        "review": "rv-dup-alpha",
+        "review_digest": "30db773c42054f4b6cd26bbe7c29acd334aa095d752d7ade2b5dffb5b8ccee8d",
+        "source": {
+          "author": "recon-clerk",
+          "digest": "b4b39c6988fcfd93713c7fb6d74ac142757cbffd37400f535d03b8e6c8d121cb",
+          "id": "ev-merge-alpha",
+          "kind": "source-disavowed",
+          "recorded": 1796141771,
+          "withdrawn": null
+        },
+        "stars": 4
+      }
+    ],
+    "format": 1,
+    "publications": [
+      {
+        "cursor": 6,
+        "digest": "ece995c4a60c2d0b7ed959d4a56e71900d099b83be14e266bd04616696d96c38",
+        "id": "pub-01-baseline",
+        "recorded": 1796141771,
+        "related_impact": [
+          {
+            "review": "rv-alpha-1",
+            "through": 1,
+            "version": 1,
+            "weight": 4
+          },
+          {
+            "review": "rv-alpha-3",
+            "through": 3,
+            "version": 1,
+            "weight": 4
+          },
+          {
+            "review": "rv-dup-alpha",
+            "through": 2,
+            "version": 1,
+            "weight": 4
+          }
+        ],
+        "score": {
+          "counted_reviews": 6,
+          "rating": "3.67",
+          "revisions": 6,
+          "weight": 24,
+          "weighted": 88
+        }
+      },
+      {
+        "cursor": 7,
+        "digest": "52fbe15d7a1e970cb66b38f1872f245c8cafa043b3e4d206f04bd6d535746bd6",
+        "id": "pub-02-merge-alpha",
+        "recorded": 1796141771,
+        "related_impact": [
+          {
+            "review": "rv-alpha-1",
+            "through": 1,
+            "version": 1,
+            "weight": 4
+          },
+          {
+            "review": "rv-alpha-3",
+            "through": 3,
+            "version": 1,
+            "weight": 4
+          },
+          {
+            "review": "rv-dup-alpha",
+            "through": 7,
+            "version": 2,
+            "weight": 0
+          }
+        ],
+        "score": {
+          "counted_reviews": 5,
+          "rating": "3.60",
+          "revisions": 7,
+          "weight": 20,
+          "weighted": 72
+        }
+      }
+    ]
+  },
+  "expected": "3e8a8c8fbfb73b50bbc294ec613711081d178b2005126ff1f76854fe0db1ffd5",
+  "shop": "tea"
+}
